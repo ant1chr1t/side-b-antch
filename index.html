@@ -1,0 +1,1240 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Сторона Б — виниловая лавка хип-хопа: обложки, 30-секундные превью, 30 понятий, тренажёры и викторина на слух.">
+<title>Сторона Б · магазин винила</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23191816'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23e64f31'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23efe7d7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=37tBdZoN-o4R4OnKOdUhcIVklXmePzsHDoWf_LefsHiJijS4rZrBO4kJpyqY9wS1us0ost-F2VaNeNQdZwho8eJCE_x9C0kLLCUBoAqBfHV5EbWtC5SDO8ICDwktTJg4PvocDWp3Vkac3jZDcAHjfRkPdJYFvlEgL2XHD1_7T3BgDoySZEZLlmzjqjGaoEH0emGUo7rIIFrIKQ22pAHZEP0jMAPtYTxAwo9KwdEGMjXXAmZdEM5J5Dt7upBO-d3o7MzIU4nx6iQv2YEdZtoODl7cqHv5d88Q-84hZr9Y1OlKAi5a5Wik6l7q-tm3RoRI" charset="UTF-8"></script><style>
+:root{
+  --night:#ffffff;
+  --wall:#f7f6f2;
+  --surface:#efede6;
+  --paper:#181816;
+  --wood:#c6a076;
+  --oak:#9a6b39;
+  --red:#d93b21;
+  --ochre:#a65e1f;
+  --gold:#b8381d;
+  --dim:#636059;
+  --line:rgba(24,24,22,0.13);
+  --mono:'IBM Plex Mono',Consolas,monospace;
+  --sans:'Manrope',Arial,sans-serif;
+  --head:'Unbounded','Manrope',sans-serif;
+  --serif:'Playfair Display',Georgia,serif;
+  --side:clamp(16px,4.5vw,64px);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-width:320px;scroll-behavior:smooth}
+body{
+  background:#ffffff;
+  color:var(--paper);
+  font:15px/1.55 var(--sans);
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  overflow-x:hidden;
+}
+body.has-dock{padding-bottom:92px}
+a{color:inherit;text-underline-offset:3px}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:9px 14px;min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:all .16s}
+button:active{transform:translateY(1px)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+img{max-width:100%;display:block}
+[hidden]{display:none!important}
+.ico{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* Header */
+.mast{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.mastinner{max-width:1440px;margin:auto;padding:0 var(--side);min-height:68px;display:flex;align-items:center;gap:clamp(10px,3vw,36px);flex-wrap:wrap}
+.brand{text-decoration:none;display:inline-flex;align-items:center;gap:10px;font:400 19px var(--head);letter-spacing:.03em;color:var(--paper)}
+.brand em{font-style:normal;color:var(--red)}
+.badge{width:32px;height:32px;border-radius:50%;position:relative;flex:none;background:radial-gradient(circle,#ffffff 0 6%,var(--red) 7% 31%,#181816 32% 52%,#5c564b 53% 55%,#181816 56% 100%);box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.mast nav{display:flex;align-items:center;gap:clamp(8px,2.2vw,28px);margin:0 auto}
+.mast nav a{text-decoration:none;font:500 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--dim);padding:10px 4px;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+.mast nav a:hover,.mast nav a[aria-current=page]{color:var(--paper)}
+.mast nav a[aria-current=page]{border-bottom-color:var(--red)}
+.navTools{display:flex;align-items:center;gap:4px}
+.navTools button{min-width:40px;padding:8px;border-radius:6px;color:var(--paper)}
+.navTools button:hover{background:rgba(24,24,22,.06);color:var(--red)}
+.stockCount{font:600 11px var(--mono);color:var(--red)}
+.ruled{height:1px;background:linear-gradient(90deg,transparent,rgba(24,24,22,.12),rgba(217,59,33,.35),rgba(24,24,22,.12),transparent)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:linear-gradient(135deg,#ffffff 0%,#f7f5ef 60%,#f2efe7 100%)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(90deg,transparent 0 68px,rgba(24,24,22,.025) 68px 69px)}
+.heroInner{max-width:1440px;margin:auto;padding:clamp(36px,6vw,78px) var(--side);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(290px,.95fr);gap:36px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:500 11px var(--mono);color:var(--ochre);text-transform:uppercase;letter-spacing:.1em}
+.eyebrow::before{content:"";width:24px;height:2px;background:var(--red)}
+.heroTitle{margin:18px 0 12px;font:800 clamp(36px,4.8vw,72px)/.96 var(--head);text-transform:uppercase;letter-spacing:-.02em;color:var(--paper)}
+.heroTitle span{color:var(--red);margin-left:10px}
+.heroLead{max-width:500px;font-size:17px;color:#3d3a34;margin:0 0 16px}
+.editionLine{font:500 12px var(--mono);color:var(--dim)}
+.editionLine strong{color:var(--paper)}
+.heroActions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btnPrimary{background:var(--red);color:#fff;border:1px solid var(--red);font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.05em;padding:12px 20px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;border-radius:3px}
+.btnPrimary:hover{background:#be2f18;color:#fff}
+.btnSecondary{background:#ffffff;color:var(--paper);border:1px solid rgba(24,24,22,.28);font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.05em;padding:12px 20px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;border-radius:3px}
+.btnSecondary:hover{background:var(--paper);color:#ffffff}
+
+/* 3D Vinyl Stage */
+.stageWrap{position:relative;display:grid;place-items:center;padding:18px 0;perspective:1100px}
+.vinylStage{position:relative;width:min(100%,460px);aspect-ratio:1.15/1;transform-style:preserve-3d;transition:transform .2s ease-out;cursor:pointer}
+.stageGlow{position:absolute;inset:10%;border-radius:50%;background:radial-gradient(circle,rgba(217,59,33,.14),rgba(198,160,118,.16) 50%,transparent 72%);filter:blur(24px);z-index:0}
+.sleeve3d{position:absolute;left:2%;top:8%;width:64%;aspect-ratio:1;z-index:3;box-shadow:12px 18px 32px rgba(24,24,22,.22);border:1px solid rgba(24,24,22,.12);transform:rotate(-4deg);transition:transform .3s}
+.sleeve3d img{width:100%;height:100%;object-fit:cover}
+.vinylStage:hover .sleeve3d{transform:rotate(-7deg) translate(-6px,-4px)}
+.disc3d{position:absolute;right:2%;top:8%;width:66%;aspect-ratio:1;z-index:2;border-radius:50%;background:repeating-radial-gradient(circle,#141412 0 2px,#262420 3px 4px,#151513 5px 6px);border:4px solid #101010;box-shadow:0 14px 30px rgba(24,24,22,.28),inset 0 0 0 12px rgba(255,255,255,.04);transition:transform .4s}
+.disc3d::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(transparent 10deg,rgba(255,255,255,.18) 42deg,transparent 75deg 195deg,rgba(255,255,255,.14) 225deg,transparent 255deg)}
+.disc3d .label{position:absolute;inset:33%;border-radius:50%;background:#d93b21 center/cover;border:3px solid #141411;box-shadow:inset 0 0 0 3px rgba(0,0,0,.35)}
+.disc3d .label::after{content:"";position:absolute;inset:42%;border-radius:50%;background:#ffffff;border:1px solid #111}
+.disc3d.spinning{animation:spin 2.8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tonearm{position:absolute;right:6%;top:5%;width:10px;height:44%;z-index:4;background:linear-gradient(90deg,#9c968b,#ffffff,#736e65);border-radius:4px;transform:rotate(24deg);transform-origin:top center;box-shadow:3px 4px 8px rgba(0,0,0,.22);transition:transform .4s}
+.tonearm.active{transform:rotate(34deg)}
+.tonearm::before{content:"";position:absolute;top:-8px;left:-9px;width:28px;height:28px;border-radius:50%;background:radial-gradient(circle,#ffffff,#a8a296);border:2px solid #444}
+.tonearm::after{content:"";position:absolute;bottom:-6px;left:-3px;width:16px;height:20px;background:var(--red);border:2px solid #1a1916;border-radius:2px}
+.heroPlay{position:absolute;right:2%;bottom:0;z-index:6;background:#ffffff;color:var(--paper);border:1px solid rgba(24,24,22,.3);font:500 12px var(--mono);padding:10px 16px;border-radius:4px;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+.heroPlay:hover{background:var(--red);border-color:var(--red);color:#fff}
+.noteTag{position:absolute;left:2%;bottom:0;z-index:6;background:#ffffff;color:var(--paper);border:1px solid var(--line);padding:7px 12px;font:500 11px var(--mono);text-transform:uppercase;border-radius:3px}
+
+.marquee{background:#f3f0e8;border-bottom:1px solid var(--line)}
+.marqueeInner{max-width:1440px;margin:auto;padding:10px var(--side);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font:500 11px var(--mono);color:var(--dim);text-transform:uppercase;letter-spacing:.06em}
+.marqueeInner strong{color:var(--paper)}
+
+/* Sections & Shelves */
+.section{max-width:1440px;margin:auto;padding:40px var(--side)}
+.sectionHead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.sectionTitle{margin:6px 0 0;font:400 clamp(26px,3.6vw,42px)/1.05 var(--head);color:var(--paper)}
+.sectionSub{margin:6px 0 0;font:500 11px var(--mono);color:var(--dim);letter-spacing:.04em;text-transform:uppercase}
+.minorLink{font:500 12px var(--mono);color:var(--ochre);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.minorLink:hover{color:var(--red);text-decoration:underline}
+
+/* Light Shelf */
+.wallShelf{position:relative;margin:18px 0 32px;padding:18px 18px 28px;background:var(--wall);border:1px solid var(--line);border-bottom:14px solid var(--wood);box-shadow:0 10px 24px rgba(24,24,22,.06);border-radius:4px 4px 2px 2px}
+.shelfMarker{font:500 11px var(--mono);color:var(--ochre);text-transform:uppercase;letter-spacing:.08em;margin-bottom:16px;display:flex;justify-content:space-between;gap:12px}
+.shelfGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:22px 16px}
+.featuredRow{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+
+/* Record Card */
+.record{position:relative;display:flex;flex-direction:column;background:#ffffff;border:1px solid var(--line);padding:12px;border-radius:4px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.record:hover{transform:translateY(-4px);border-color:rgba(24,24,22,.35);box-shadow:0 10px 22px rgba(24,24,22,.08)}
+.coverWrap{position:relative;aspect-ratio:1;overflow:hidden;background:#efede6;border-radius:2px;box-shadow:0 4px 10px rgba(0,0,0,.1)}
+.coverWrap img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.record:hover .coverWrap img{transform:scale(1.04)}
+.pressStamp{position:absolute;left:8px;top:8px;background:rgba(255,255,255,.92);color:var(--paper);font:600 10px var(--mono);padding:3px 7px;border-radius:2px;border:1px solid var(--line)}
+.recordActions{position:absolute;right:8px;bottom:8px;display:flex;gap:6px;z-index:3}
+.circleBtn{width:36px;height:36px;min-height:36px;padding:0;border-radius:50%;background:rgba(255,255,255,.94);color:var(--paper);border:1px solid rgba(24,24,22,.22);box-shadow:0 3px 10px rgba(0,0,0,.16)}
+.circleBtn:hover,.circleBtn.isPlaying,.circleBtn.saved{background:var(--red);border-color:var(--red);color:#fff}
+.recordInfo{padding-top:10px;display:flex;flex-direction:column;gap:3px;text-decoration:none}
+.recordInfo b{font:700 15px/1.25 var(--sans);color:var(--paper)}
+.recordInfo:hover b{color:var(--red)}
+.recordArtist{font-size:13px;color:#4a4740}
+.recordSub{font:500 11px var(--mono);color:var(--dim)}
+.cutLinks{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+.cutLinks a{font:500 11px var(--mono);color:var(--ochre);text-decoration:none}
+.cutLinks a:hover{text-decoration:underline;color:var(--red)}
+.trackChips{display:flex;flex-direction:column;gap:4px;margin-top:8px}
+.trackChip{justify-content:flex-start;min-height:30px;padding:4px 8px;font:500 11px var(--mono);background:var(--wall);border:1px solid var(--line);border-radius:3px;text-align:left;color:var(--paper)}
+.trackChip:hover,.trackChip.playing{background:rgba(217,59,33,.12);border-color:var(--red);color:var(--red)}
+
+/* CD PowerTower 100 */
+.towerSection{display:grid;grid-template-columns:minmax(260px,360px) minmax(0,1fr);gap:28px;align-items:center;background:var(--wall);border:1px solid var(--line);border-radius:6px;padding:clamp(18px,3vw,32px)}
+.towerChassis{position:relative;display:flex;flex-direction:column;align-items:center;padding:16px 12px 10px;background:linear-gradient(180deg,#f1efe9,#e6e3da);border:1px solid var(--line);border-radius:8px;box-shadow:inset 0 2px 10px rgba(0,0,0,.05)}
+.towerHead{width:100%;display:flex;align-items:center;justify-content:space-between;padding:8px 12px;background:#1e1f22;color:#f5f5f5;border-radius:6px 6px 2px 2px;font:600 11px var(--mono);letter-spacing:.06em;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.towerLed{width:10px;height:10px;border-radius:50%;background:#38bdf8;box-shadow:0 0 10px #38bdf8,0 0 18px #38bdf8;display:inline-block;margin-right:8px}
+.towerBody{position:relative;width:100%;display:grid;grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr);gap:0;align-items:stretch;margin:0 auto;padding:8px 0}
+.towerPillar{background:linear-gradient(90deg,#18191c,#34363c 45%,#151618);border-radius:2px;box-shadow:inset 0 0 6px rgba(0,0,0,.6);position:relative}
+.towerPillar::after{content:"";position:absolute;left:50%;top:10px;bottom:10px;width:2px;transform:translateX(-50%);background:rgba(255,255,255,.1)}
+.towerCol{display:flex;flex-direction:column;gap:3px;padding:4px 0;min-width:0}
+.cdSlot{min-height:22px;height:22px;padding:0 6px;width:100%;min-width:0;max-width:100%;justify-content:space-between;gap:4px;background:linear-gradient(180deg,#ffffff,#e3e1dc 45%,#cfcdc7);border:1px solid rgba(24,24,22,.22);border-radius:2px;font:500 10px var(--mono);color:#1d1d1b;transition:transform .2s cubic-bezier(.2,.8,.2,1),background .15s,box-shadow .15s;overflow:hidden;white-space:nowrap}
+.towerCol.left .cdSlot{border-right:0;border-radius:3px 0 0 3px}
+.towerCol.right .cdSlot{border-left:0;border-radius:0 3px 3px 0}
+.cdSlot span{overflow:hidden;text-overflow:ellipsis;max-width:78%}
+.cdSlot small{color:var(--dim);font-size:9px}
+.towerCol.left .cdSlot:hover,.towerCol.left .cdSlot.active{transform:translateX(-12px);background:#181816;color:#ffffff;box-shadow:-4px 4px 10px rgba(0,0,0,.18);z-index:2}
+.towerCol.right .cdSlot:hover,.towerCol.right .cdSlot.active{transform:translateX(12px);background:#181816;color:#ffffff;box-shadow:4px 4px 10px rgba(0,0,0,.18);z-index:2}
+.cdSlot.active small,.cdSlot:hover small{color:#ff9d8a}
+.towerBase{width:86%;height:16px;background:linear-gradient(180deg,#2a2b30,#141518);border-radius:3px 3px 8px 8px;box-shadow:0 6px 14px rgba(0,0,0,.22)}
+.towerControls{display:flex;gap:8px;margin-top:12px;width:100%}
+.towerControls button{flex:1;min-height:36px;padding:6px 10px;background:#ffffff;border:1px solid var(--line);border-radius:4px;font:600 11px var(--mono);color:var(--paper)}
+.towerControls button:hover{background:var(--paper);color:#ffffff}
+.towerPreview{display:grid;grid-template-columns:minmax(160px,230px) minmax(0,1fr);gap:24px;align-items:center;background:#ffffff;border:1px solid var(--line);border-radius:6px;padding:22px;box-shadow:0 8px 24px rgba(24,24,22,.05)}
+.jewelCase{position:relative;aspect-ratio:1;background:#f4f3ef;border:1px solid rgba(24,24,22,.18);border-left:14px solid #222326;border-radius:3px;box-shadow:0 12px 24px rgba(0,0,0,.14);overflow:hidden}
+.jewelCase::before{content:"";position:absolute;inset:0;background:linear-gradient(125deg,rgba(255,255,255,.35) 0%,transparent 38%,transparent 65%,rgba(255,255,255,.15) 100%);pointer-events:none;z-index:2}
+.jewelCase img{width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.towerSection,.towerPreview{grid-template-columns:1fr}}
+
+/* Entrances */
+.entranceGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.entrance{display:flex;flex-direction:column;gap:12px;padding:18px;background:var(--wall);border:1px solid var(--line);border-radius:4px;text-decoration:none;transition:transform .2s,border-color .2s}
+.entrance:hover{transform:translateY(-3px);border-color:var(--red);background:#ffffff}
+.entrance small{font:600 11px var(--mono);color:var(--red);letter-spacing:.08em}
+.entranceThumbs{display:flex;gap:8px}
+.entranceThumbs img{width:56px;height:56px;object-fit:cover;border-radius:2px;box-shadow:0 3px 8px rgba(0,0,0,.14)}
+.entrance p{margin:0;font-size:14px;color:#33302b}
+
+/* Filters & Tools */
+.shopTools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:22px;padding:12px 14px;background:var(--wall);border:1px solid var(--line);border-radius:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.filters button,.toolSelect{min-height:36px;padding:6px 12px;font:500 12px var(--mono);background:#ffffff;border:1px solid var(--line);border-radius:3px;color:var(--dim)}
+.filters button[aria-pressed=true]{background:var(--paper);color:#ffffff;border-color:var(--paper);font-weight:600}
+.searchBox{flex:1 1 210px;display:flex;align-items:center;gap:8px;padding:0 10px;background:#ffffff;border:1px solid var(--line);border-radius:3px;min-height:36px}
+.searchBox input{width:100%;background:none;border:0;outline:0;font:13px var(--mono);color:var(--paper)}
+.listMode{display:flex;flex-direction:column;gap:10px}
+.listMode .record{flex-direction:row;align-items:center;gap:16px}
+.listMode .coverWrap{width:68px;flex:none}
+.listMode .recordInfo{padding:0;flex:1}
+.listMode .recordActions{position:static}
+.listMode .cutLinks{border:0;margin:0;padding:0}
+
+/* Album Detail */
+.albumHero{background:linear-gradient(125deg,#ffffff,#f5f2eb 60%,#ece8de);border-bottom:1px solid var(--line);padding:44px var(--side)}
+.albumHeroInner{max-width:1360px;margin:auto;display:grid;grid-template-columns:minmax(240px,380px) minmax(0,1fr);gap:36px;align-items:center}
+.albumHero h1{margin:10px 0 6px;font:400 clamp(30px,4.5vw,56px)/1.02 var(--head)}
+.trackList{display:flex;flex-direction:column;gap:8px;margin-top:20px}
+.trackRow{display:grid;grid-template-columns:34px minmax(0,1fr) auto auto;align-items:center;gap:12px;padding:12px 14px;background:#ffffff;border:1px solid var(--line);border-radius:4px}
+.trackRow.playing{border-color:var(--red);background:rgba(217,59,33,.06)}
+.trackRow .num{font:600 12px var(--mono);color:var(--ochre)}
+.trackRow b{display:block;font-size:15px}
+.trackRow small{font:12px var(--mono);color:var(--dim)}
+
+/* Glossary & Article */
+.wordRegister{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.wordRegister a{text-decoration:none;padding:6px 11px;background:#ffffff;border:1px solid var(--line);border-radius:3px;font:500 12px var(--mono);color:var(--paper)}
+.wordRegister a:hover{border-color:var(--red);color:var(--red)}
+.wordRegister small{color:var(--ochre);margin-right:6px}
+.articleLayout{max-width:1360px;margin:auto;padding:30px var(--side) 60px;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:32px;align-items:start}
+.articleCard{background:#ffffff;border:1px solid var(--line);border-top:5px solid var(--red);padding:clamp(20px,3.5vw,38px);border-radius:4px;box-shadow:0 6px 20px rgba(24,24,22,.04)}
+.articleCard h1{margin:10px 0 12px;font:400 clamp(32px,5vw,56px)/1.02 var(--head)}
+.articleDef{font:700 20px/1.45 var(--serif);color:var(--paper);margin:0 0 20px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.essay p{font-size:16px;line-height:1.68;color:#33302b;margin:0 0 16px}
+.quoteBox{margin:20px 0;padding:16px 20px;background:var(--wall);border-left:4px solid var(--red);font:italic 18px/1.5 var(--serif);color:var(--paper)}
+
+/* Aphex Twin / AllTripHop Callout */
+.alltriphopBox{margin:22px 0;padding:18px 20px;background:#fdf6ee;border:1px solid var(--wood);border-radius:4px}
+.alltriphopBox h3{margin:0 0 8px;font:600 14px var(--mono);color:var(--red);text-transform:uppercase;letter-spacing:.06em}
+.alltriphopBox p{margin:0 0 12px;font-size:15px;color:var(--paper)}
+.alltriphopLinks{display:flex;flex-wrap:wrap;gap:10px}
+
+/* Trip-Hop Dual CD Discs */
+.dualDiscs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:22px 0}
+.cdCard{background:var(--wall);border:1px solid var(--line);padding:18px;border-radius:4px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px}
+.cdDisc{width:150px;height:150px;border-radius:50%;position:relative;cursor:pointer;background:radial-gradient(circle,#ffffff 0 14%,#eee 15% 22%,transparent 23%),conic-gradient(from 30deg,#d7d1c0,#93b8cc,#d6c3f0,#ebb2a1,#ece6b3,#94dbbe,#c1cdf0,#d7d1c0);border:3px solid #d4d0c5;box-shadow:0 8px 18px rgba(0,0,0,.14);overflow:hidden}
+.cdDisc img{width:100%;height:100%;object-fit:cover;opacity:.9}
+.cdDisc::after{content:"";position:absolute;inset:39%;border-radius:50%;background:#ffffff;border:4px solid rgba(24,24,22,.35)}
+.cdDisc.spinning{animation:spin 2.4s linear infinite}
+
+/* Interactive Web Audio Lab */
+.labBox{margin:24px 0;padding:18px 20px;background:var(--wall);border:1px solid var(--line);border-radius:4px}
+.labHead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.labHead b{font:600 12px var(--mono);color:var(--ochre);text-transform:uppercase;letter-spacing:.07em}
+.padGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.padBtn{background:#ffffff;border:1px solid var(--line);border-bottom:4px solid #c9c4b8;color:var(--paper);font:600 13px var(--mono);min-height:60px;border-radius:4px;flex-direction:column;gap:2px}
+.padBtn:hover,.padBtn.lit{background:var(--red);border-color:var(--red);color:#fff}
+.seqGrid{display:grid;grid-template-columns:56px repeat(8,1fr);gap:6px;align-items:center;margin-bottom:12px}
+.seqGrid span{font:600 11px var(--mono);color:var(--dim)}
+.seqStep{min-height:34px;padding:0;background:#ffffff;border:1px solid var(--line);border-radius:3px}
+.seqStep[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.seqStep.now{outline:2px solid var(--paper)}
+.labOut{margin-top:10px;font:500 13px var(--mono);color:var(--red);min-height:20px}
+
+/* Aside */
+.asideCard{background:#ffffff;border:1px solid var(--line);padding:18px;border-radius:4px;margin-bottom:18px}
+.asideCard img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:2px;margin:12px 0}
+.relLink{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;background:var(--wall);border:1px solid var(--line);border-radius:3px;text-decoration:none;margin-top:8px;font-size:13px}
+.relLink:hover{border-color:var(--red);color:var(--red);background:#ffffff}
+
+/* Quiz */
+.quizBox{max-width:780px;margin:auto;background:#ffffff;border:1px solid var(--line);padding:clamp(22px,4vw,38px);border-radius:6px;box-shadow:0 8px 24px rgba(24,24,22,.05)}
+.quizTop{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin:18px 0 24px}
+.quizCover{width:168px;height:168px;position:relative;border-radius:4px;overflow:hidden;border:1px solid var(--line);flex:none;background:#eee}
+.quizCover img{width:100%;height:100%;object-fit:cover;filter:blur(22px) brightness(.7);transition:filter .45s}
+.quizCover.revealed img{filter:none}
+.quizChoices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.quizChoices button{justify-content:flex-start;padding:14px 16px;background:var(--wall);border:1px solid var(--line);border-radius:4px;font:600 14px var(--sans);text-align:left}
+.quizChoices button:hover:not(:disabled){border-color:var(--red);color:var(--red);background:#ffffff}
+.quizChoices button.right{background:rgba(36,138,77,.14);border-color:#248a4d;color:#14522d}
+.quizChoices button.wrong{background:rgba(217,59,33,.14);border-color:var(--red);color:#8f1f0d}
+.quizFeedback{margin-top:18px;padding:14px 16px;background:var(--wall);border-left:3px solid var(--red);border-radius:3px}
+
+/* Persistent Dock */
+#dock{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(24,24,22,.08)}
+.dockInner{max-width:1440px;margin:auto;padding:10px var(--side);display:grid;grid-template-columns:minmax(160px,280px) auto minmax(120px,1fr) auto;align-items:center;gap:14px}
+.dockMeta{display:flex;align-items:center;gap:10px;min-width:0}
+.dockMeta img{width:44px;height:44px;object-fit:cover;border-radius:3px;flex:none}
+.dockMeta div{min-width:0}
+.dockMeta b,.dockMeta small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dockMeta b{font-size:13px}
+.dockMeta small{font:11px var(--mono);color:var(--dim)}
+.dockBtns{display:flex;align-items:center;gap:4px}
+.dockBtns button{min-width:36px;height:36px;min-height:36px;padding:0;border-radius:50%}
+.dockBtns .playMain{background:var(--red);color:#fff;width:40px;height:40px}
+.dockProg{display:flex;align-items:center;gap:10px;font:11px var(--mono);color:var(--dim)}
+.dockProg input{flex:1;accent-color:var(--red);cursor:pointer}
+.dockRight{display:flex;align-items:center;gap:8px;font:11px var(--mono)}
+
+/* Dialog & Toast */
+dialog{background:#ffffff;color:var(--paper);border:1px solid var(--line);border-radius:6px;padding:0;max-width:560px;width:calc(100% - 28px);box-shadow:0 20px 50px rgba(0,0,0,.22)}
+dialog::backdrop{background:rgba(24,24,22,.45);backdrop-filter:blur(4px)}
+.modalHead{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
+.modalHead h2{margin:0;font:400 20px var(--head)}
+.modalBody{padding:20px;max-height:70vh;overflow-y:auto}
+#toast{position:fixed;right:20px;bottom:98px;z-index:60;background:var(--paper);color:#ffffff;font:600 12px var(--mono);padding:10px 16px;border-radius:4px;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.footer{margin-top:auto;border-top:1px solid var(--line);background:var(--wall);padding:22px var(--side);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font:12px var(--mono);color:var(--dim)}
+
+@media(max-width:900px){
+  .heroInner,.albumHeroInner,.articleLayout{grid-template-columns:1fr}
+  .dockInner{grid-template-columns:1fr auto;gap:8px}
+  .dockProg,.dockRight{display:none}
+}
+@media(max-width:600px){
+  .shelfGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}
+  .quizChoices{grid-template-columns:1fr}
+  .padGrid{grid-template-columns:repeat(2,1fr)}
+  .mast nav{order:3;width:100%;justify-content:space-between;border-top:1px solid var(--line)}
+}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="mastinner">
+    <a href="#home" class="brand"><i class="badge"></i>СТОРОНА <em>Б</em></a>
+    <nav aria-label="Отделы магазина">
+      <a href="#home">Витрина</a>
+      <a href="#records">Каталог</a>
+      <a href="#guide">Словарь</a>
+      <a href="#quiz">На слух</a>
+    </nav>
+    <div class="navTools">
+      <button id="findBtn" title="Поиск по магазину" aria-label="Поиск"></button>
+      <button id="savedBtn" title="Моя полка" aria-label="Моя полка"><span id="savedIcon"></span><b class="stockCount" id="stockCount">0</b></button>
+      <button id="shareBtn" title="Поделиться ссылкой" aria-label="Поделиться"></button>
+    </div>
+  </div>
+  <div class="ruled"></div>
+</header>
+
+<main id="view"></main>
+
+<footer class="footer">
+  <a href="#home" class="brand"><i class="badge"></i>СТОРОНА <em>Б</em></a>
+</footer>
+
+<section id="dock" hidden aria-label="Проигрыватель"></section>
+
+<dialog id="modal">
+  <div class="modalHead">
+    <h2 id="modalTitle">Поиск</h2>
+    <button id="closeModalBtn" aria-label="Закрыть">✕</button>
+  </div>
+  <div class="modalBody" id="modalBody"></div>
+</dialog>
+
+<div id="toast" hidden role="status"></div>
+
+<script id="db" type="application/json">{"media": {"0": {"name": "Doomsday (Instrumental)", "artist": "MF DOOM", "album": "Operation: Doomsday (Complete)", "year": 1999, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/39/99/25/399925ca-1b3d-d4b8-8a77-b9946edb5d20/36768.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/58/58/645858f5-fe73-2d5f-45c5-823d5c8fdac3/mzaf_1838070911465950440.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/doomsday-instrumental/1654811465?i=1654813188&uo=4"}, "1": {"name": "Luv(sic.), Pt. 3 [feat. Shing02]", "artist": "Nujabes", "album": "Modal Soul", "year": 2005, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/79/7e/a1/797ea11f-b90c-c4c5-f874-6a6ccd2c22a7/HPD5.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/8c/eb/b28ceb79-3577-bf0b-ff7b-f6a1336e29cf/mzaf_16455029955323036412.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/luv-sic-pt-3-feat-shing02/1078914477?i=1078914488&uo=4"}, "2": {"name": "a lot", "artist": "21 Savage", "album": "i am > i was", "year": 2018, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/07/94/f7/0794f7c3-0042-6aa8-022e-ae008868eb75/886447365144.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/6d/f5/c46df5e4-0dce-9891-a904-eaabf53de168/mzaf_8577526829310587620.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/a-lot/1447452167?i=1447452168&uo=4"}, "3": {"name": "I Love You", "artist": "East of Underground", "album": "East of Underground", "year": 1971, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a5/23/6d/a5236d18-0e22-5cd2-8917-4a4023da8767/659457508326_Cover.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/9a/fc/9d9afce7-286e-b685-e082-13e92c9479c0/mzaf_491831860189505425.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/i-love-you/1705357416?i=1705357908&uo=4"}, "5": {"name": "Trance (Instrumental)", "artist": "Metro Boomin", "album": "HEROES & VILLAINS (Heroes Version)", "year": 2022, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c3/ef/1d/c3ef1dfc-e1f5-e885-8be7-f3155581ddf8/22UM1IM40165.rgb.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/db/b4/c2dbb413-227d-df4f-00ad-3edb185385cb/mzaf_16166992894047633743.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/trance-instrumental/1657889861?i=1657890415&uo=4"}, "6": {"name": "IGOR'S THEME", "artist": "Tyler, The Creator", "album": "IGOR", "year": 2019, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0c/06/05/0c060581-6242-6a2a-a677-20170f2cf8da/886447710180.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/f1/58/b5f158c7-0938-82de-e380-a19444cd0260/mzaf_4489287100179218200.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/igors-theme/1463409338?i=1463409349&uo=4"}, "7": {"name": "Swimming Pools (Drank) [Extended Version]", "artist": "Kendrick Lamar", "album": "good kid, m.A.A.d city", "year": 2012, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9a/50/a1/9a50a1d8-01c2-2504-8d99-3f2fc7e5c2ff/12UMGIM52988.rgb.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/ef/2b/69ef2bad-c9da-b054-c349-054d8df3ac98/mzaf_15241539468503978747.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/swimming-pools-drank-extended-version/1471277623?i=1471277633&uo=4"}, "9": {"name": "Stars Align", "artist": "Yung Lean", "album": "Warlord (Deluxe)", "year": 2016, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/73/7d/bb737d3f-3b1a-925b-c593-e3ee9b62f426/5054526809185.png/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/28/5d/5e285d05-817d-4104-0e88-318b099b7ae5/mzaf_13055650854946806047.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/stars-align/1617034719?i=1617034741&uo=4"}, "10": {"name": "Noid", "artist": "Tyler, The Creator", "album": "CHROMAKOPIA +", "year": 2024, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/88/46/2c884679-3a9e-0cb6-779d-559ebfd23781/196873735177.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/73/bf/6573bfba-aff9-d8f1-e426-d58b023018b7/mzaf_732996950999732098.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/noid/1848186174?i=1848186180&uo=4"}, "11": {"name": "Low Life (feat. The Weeknd)", "artist": "Future", "album": "EVOL", "year": 2016, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/35/39/ef/3539eff9-49dc-db4d-7e82-22244f17c5f4/886445733785.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d1/81/cd/d181cd62-dd0a-502c-40e2-c9d01c5f1486/mzaf_13694903938571323497.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/low-life-feat-the-weeknd/1081197061?i=1081197290&uo=4"}, "12": {"name": "Time: The Donut of the Heart", "artist": "J Dilla", "album": "Donuts", "year": 2006, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/d3/c5/63d3c537-ac30-86e7-8e69-8a03a5346209/792.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/0d/91/830d9165-43ed-d8fd-2528-f20acdf13fd5/mzaf_48590175490041571.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/time-the-donut-of-the-heart/108233171?i=108232662&uo=4"}, "13": {"name": "EAST", "artist": "Earl Sweatshirt", "album": "FEET OF CLAY (Deluxe)", "year": 2019, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/45/51/92/4551926e-4a95-a934-e5ea-62a945a7ff8f/093624890508.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9d/6f/eb/9d6febcb-e05d-8f38-034d-7e7abec2522e/mzaf_9452894211564921194.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/east/1523465473?i=1523465475&uo=4"}, "14": {"name": "Not Like Us", "artist": "Kendrick Lamar", "album": "Not Like Us - Single", "year": 2024, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/3a/3f/313a3fbc-bb8f-80c7-b5a2-e226869a38cd/24UMGIM51924.rgb.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/e0/e8/2de0e874-cd0b-e9a9-e876-76be13a86662/mzaf_12385336780649591409.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/not-like-us/1781353928?i=1781353929&uo=4"}, "15": {"name": "Rap God", "artist": "Eminem", "album": "The Marshall Mathers LP2 (Deluxe)", "year": 2013, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/50/a2/d5/50a2d5a8-8ba5-c8a0-421c-70635bf9e80d/00602537542710.rgb.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/6d/05/0f6d0556-6fb9-c0ee-ea5b-c08f5b0e5880/mzaf_11226521513197111611.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/rap-god/1440862900?i=1440864098&uo=4"}, "16": {"name": "None Shall Pass", "artist": "Aesop Rock", "album": "None Shall Pass (Bonus Edition)", "year": 2007, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c4/55/98/c45598b7-41eb-0b06-d8d2-9ef5706caf89/33580.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/a3/43/d0a343d1-8847-98ab-7a95-8d7ef83ad7a5/mzaf_8751446506612021793.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/none-shall-pass/1623690046?i=1623690092&uo=4"}, "17": {"name": "Lodi Dodi (Radio Edit)", "artist": "Snoop Dogg", "album": "Lodi Dodi (Radio Edit) - Single", "year": 1993, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/a6/ad/93a6ade1-b53a-024c-d613-df79e845ea78/712132267601_cover.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/0b/a6/d90ba665-cb8b-4de8-a8af-1cb87d795c1a/mzaf_1518019572621013008.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/lodi-dodi-radio-edit/6830888656?i=6830888657&uo=4"}, "18": {"name": "Les", "artist": "Childish Gambino", "album": "Camp", "year": 2011, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/23/b8/8f23b822-dd02-573a-60d7-b20226819fd1/0892038002411_Cover.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/27/4f/fd274fcc-f13b-9836-ccd1-2b98a81cffbc/mzaf_1478268072062436819.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/les/1771705793?i=1771705804&uo=4"}, "19": {"name": "Black and Yellow", "artist": "Wiz Khalifa", "album": "Rolling Papers (Deluxe Version)", "year": 2010, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f9/94/a5/f994a581-9a92-93b8-545c-bff0cfc8bb21/mzi.aaflurfx.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/dd/e9/52dde9d0-d93a-8c45-ffa3-3a5987188951/mzaf_5778739946408815207.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/black-and-yellow/426754280?i=426754283&uo=4"}, "20": {"name": "Protect Ya Neck (The Jump Off)", "artist": "Wu-Tang Clan", "album": "The W", "year": 2000, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/6d/f6/4e/6df64e37-252e-8586-ed71-4b171afd020c/886447449936.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/54/f4/fa54f404-da2f-4791-06f4-5f9ca67a60a0/mzaf_18093386659795358587.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/protect-ya-neck-the-jump-off-feat-inspectah-deck/1442977926?i=1442978204&uo=4"}, "21": {"name": "Inner City Boundaries", "artist": "Freestyle Fellowship", "album": "Innercity Griots", "year": 1993, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/72/b1/58/72b158f9-7327-4082-1b6b-d5a8ea67dc0d/00016244405020.rgb.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9e/58/eb/9e58eb5a-1789-0ae6-f390-f72266a237ba/mzaf_3401478058920168555.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/inner-city-boundaries/1443741507?i=1443741662&uo=4"}, "23": {"name": "Building Steam With a Grain of Salt", "artist": "DJ Shadow", "album": "Endtroducing (Deluxe Edition)", "year": 1996, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/25/b9/e4/25b9e4bf-f039-39d5-a46c-9b84e12eb818/5400863103330_cover.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/7b/d6/ea7bd60f-3715-fded-ff71-d8a54b0a0dbe/mzaf_14162700819811886987.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/building-steam-with-a-grain-of-salt-alternate/1660367299?i=1660367647&uo=4"}, "25": {"name": "Through the Wire", "artist": "Kanye West", "album": "The College Dropout", "year": 2004, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/15/05/09/15050911-a2f1-9ebc-0d16-6e8faad1cf80/00602567924326.rgb.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/45/22/f44522de-4cd9-b35c-61e2-e9c7c7784682/mzaf_7953631545375879531.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/through-the-wire/1437467864?i=1437467903&uo=4"}, "26": {"name": "Bad and Boujee (feat. Lil Uzi Vert)", "artist": "Migos", "album": "Culture", "year": 2016, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b9/3d/60/b93d604d-e3e4-813b-1feb-8be6d6d0af89/22UMGIM27531.rgb.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/26/bb/6026bb91-53d6-1202-406a-ad8cfe0ba3fb/mzaf_14191671865341172943.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/bad-and-boujee-feat-lil-uzi-vert/1615488284?i=1615488589&uo=4"}, "28": {"name": "We Can Get Down", "artist": "A Tribe Called Quest", "album": "Midnight Marauders", "year": 1993, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d1/90/11/d1901153-4595-7f2f-12d2-661be9eef883/012414149022.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/2d/fd/f22dfd6e-e5a4-786d-3e40-06ccc62c430d/mzaf_16386303615035800706.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/we-can-get-down/265670545?i=265670614&uo=4"}, "32": {"name": "Trance", "artist": "Metro Boomin, Travis Scott & Young Thug", "album": "HEROES & VILLAINS", "year": 2022, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/f7/2b/82f72ba4-524c-fc9d-cb8c-5a96d2ddf536/22UM1IM35267.rgb.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/66/ad/8666ad4c-7104-f8e2-6676-88fdd4cfece4/mzaf_11991779518497567802.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/trance/1657583857?i=1657584149&uo=4"}, "33": {"name": "No Problem (feat. Lil Wayne & 2 Chainz)", "artist": "Chance the Rapper", "album": "Coloring Book (10 Year Anniversary Edition)", "year": 2016, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/d1/cc/49d1ccaf-417c-3c63-d02c-f83ad2968e33/5064159885722_cover.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/9f/91/ea9f918f-b0da-eddf-8c36-fc4906748516/mzaf_6680686627423593022.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/no-problem-feat-lil-wayne-2-chainz/6842649933?i=6842649942&uo=4"}, "34": {"name": "Glory Box", "artist": "Portishead", "album": "Dummy", "year": 1994, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/71/93/c1719342-df7d-e9c5-c87c-53dae5afb289/00042282855329.rgb.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/b2/a4/40b2a45b-eacf-818f-7af6-f7f8b3885230/mzaf_16256497095178600689.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/glory-box/1440653096?i=1440653206&uo=4"}, "35": {"name": "Xtal", "artist": "Aphex Twin", "album": "Selected Ambient Works 85-92", "year": 1992, "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5f/b3/e0/5fb3e08d-c2cd-3da4-6ad7-c5dc61803683/cover.jpg/500x500bb.jpg", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/a9/59/a1a9593a-f705-ca02-495f-2d83f83e4e49/mzaf_282027520707936830.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/xtal/1668862636?i=1668862649&uo=4"}}, "extras": {"0": [{"name": "Rhymes Like Dimes (feat. DJ Cucumber Slice)", "artist": "MF DOOM", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/6f/4a/1b6f4af1-ccbb-7803-7e11-e70c50fbc30f/mzaf_12569267094227706706.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/rhymes-like-dimes-feat-dj-cucumber-slice/1654811465?i=1654811473&uo=4"}, {"name": "The Finest (feat. Tommy Gunn)", "artist": "MF DOOM", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/b3/05/d5b3059d-3fe5-b997-8504-6c28bf305c59/mzaf_7835178152296692956.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/the-finest-feat-tommy-gunn/1654811465?i=1654811475&uo=4"}], "1": [{"name": "Feather (feat. Cise Star & Akin Yai)", "artist": "Nujabes", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/2b/bc/d22bbc43-e22a-3f66-6949-bbbc67d22e7b/mzaf_4638368670072829189.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/feather-feat-cise-star-akin-yai/1078914477?i=1078914485&uo=4"}, {"name": "Reflection Eternal", "artist": "Nujabes", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/c4/99/16c49984-3e57-9716-371b-240ed534beb2/mzaf_6788647659243770335.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/reflection-eternal/1078914477?i=1078914487&uo=4"}], "2": [{"name": "break da law", "artist": "21 Savage", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/93/ba/1693ba20-3ea7-1bf4-7c5e-029ec3bbbcd8/mzaf_8907916417712896680.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/break-da-law/1447452167?i=1447452170&uo=4"}, {"name": "a&t", "artist": "21 Savage", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/d0/4d/59d04d89-9bf2-21a2-ee60-28a0e66b18f9/mzaf_1983589512088354967.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/a-t/1447452167?i=1447452171&uo=4"}], "3": [{"name": "Higher", "artist": "East of Underground", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/0b/21/850b21a6-deae-0b7b-6a8b-a3faf0753e36/mzaf_8169293114539109265.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/higher/1705357416?i=1705357422&uo=4"}, {"name": "Smiling Faces", "artist": "East of Underground", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/80/98/67809829-9329-f11e-b22c-56ac0a6cd5e3/mzaf_12432630021072268.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/smiling-faces/1705357416?i=1705357666&uo=4"}], "5": [{"name": "On Time", "artist": "Metro Boomin & John Legend", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/c1/43/7ec143ab-bc24-701c-f548-4da0f14cfabd/mzaf_16347800151400986477.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/on-time/1657889861?i=1657889862&uo=4"}, {"name": "Superhero (Heroes & Villains)", "artist": "Metro Boomin, Future & Chris Brown", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/b0/70/39b07047-acc5-a9e3-63a5-22e674979015/mzaf_7942150626886145222.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/superhero-heroes-villains/1657889861?i=1657890319&uo=4"}], "6": [{"name": "EARFQUAKE", "artist": "Tyler, The Creator", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/b5/47/bdb547fb-d482-35d0-bb55-478a48bbb5d5/mzaf_17120481313607472448.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/earfquake/1463409338?i=1463409350&uo=4"}, {"name": "I THINK", "artist": "Tyler, The Creator", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/03/a7/9e03a75f-1723-66f9-8427-9cc3e31bb400/mzaf_13753441255673905920.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/i-think/1463409338?i=1463409354&uo=4"}], "7": [{"name": "Money Trees (feat. Jay Rock)", "artist": "Kendrick Lamar", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/34/c3/c634c385-9239-9de1-cc50-9382e4dc158d/mzaf_2549698932550737440.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/money-trees-feat-jay-rock/1471277623?i=1471277629&uo=4"}, {"name": "Sherane a.k.A Master Splinter's Daughter", "artist": "Kendrick Lamar", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/c7/a9/a2c7a97a-dc74-f844-1e22-d55f4fdd8440/mzaf_1765963585506516719.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/sherane-a-k-a-master-splinters-daughter/1471277623?i=1471277624&uo=4"}], "9": [{"name": "Immortal", "artist": "Yung Lean", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/73/3a/4a733aed-da1a-be83-7202-6d5b8dc11a10/mzaf_10268225459725022273.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/immortal/1617034719?i=1617034720&uo=4"}, {"name": "Highway Patrol (feat. Bladee)", "artist": "Yung Lean", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/58/02/205802bb-bdb2-5922-43db-4615187772f0/mzaf_12671508351189141296.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/highway-patrol-feat-bladee/1617034719?i=1617034721&uo=4"}], "10": [{"name": "St. Chroma (feat. Daniel Caesar)", "artist": "Tyler, The Creator", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/35/98/063598e6-88d4-b72d-a422-06eddaa26282/mzaf_13786325034412948125.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/st-chroma-feat-daniel-caesar/1848186174?i=1848186175&uo=4"}, {"name": "Rah Tah Tah", "artist": "Tyler, The Creator", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/c5/e0/2dc5e018-aed7-777f-b763-f3da08bb5acd/mzaf_4322484085038936886.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/rah-tah-tah/1848186174?i=1848186178&uo=4"}], "11": [{"name": "Ain't No Time", "artist": "Future", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9b/65/51/9b6551d0-bc9f-8940-5bd4-e9d00244f57f/mzaf_18116305883976804504.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/aint-no-time/1081197061?i=1081197281&uo=4"}, {"name": "In Her Mouth", "artist": "Future", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3e/6c/ee/3e6cee0b-2ac8-280a-95f2-9bc2c833f9e6/mzaf_4382015041638627001.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/in-her-mouth/1081197061?i=1081197282&uo=4"}], "12": [{"name": "Workinonit", "artist": "J Dilla", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/fc/7d/cafc7db7-191f-ca5a-90e3-12768b7ac923/mzaf_6221509463621770183.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/workinonit/108233171?i=108232524&uo=4"}, {"name": "Waves", "artist": "J Dilla", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/17/27/0d17279b-ff48-c001-53c2-bdcbd466fc06/mzaf_18061426158458197329.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/waves/108233171?i=108232532&uo=4"}], "13": [{"name": "74", "artist": "Earl Sweatshirt", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/95/79/8c/95798cf0-4338-f835-c7f4-a05ee7650427/mzaf_17218885082258531415.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/74/1523465473?i=1523465474&uo=4"}, {"name": "MTOMB (feat. Liv.e)", "artist": "Earl Sweatshirt", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a2/96/4f/a2964f4a-366d-7284-0f67-953530041819/mzaf_6511323300024331503.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/mtomb-feat-liv-e/1523465473?i=1523465476&uo=4"}], "15": [{"name": "Bad Guy", "artist": "Eminem", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/a2/c0/38a2c0c9-d403-8708-6a01-a95802c27e6d/mzaf_16047414460722160750.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/bad-guy/1440862900?i=1440863636&uo=4"}, {"name": "Rhyme Or Reason", "artist": "Eminem", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/d0/c3/ebd0c3b2-8354-0f29-78ef-3938823ed7ec/mzaf_18382440676925246687.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/rhyme-or-reason/1440862900?i=1440863650&uo=4"}], "16": [{"name": "Keep Off the Lawn", "artist": "Aesop Rock", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/21/38/7f21386c-61fa-9505-c659-3b14a7e4ea2d/mzaf_4363911575228128036.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/keep-off-the-lawn/1623690046?i=1623690084&uo=4"}, {"name": "Catacomb Kids", "artist": "Aesop Rock", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/68/3d/fa683d41-e051-0e0a-4162-086b271986dd/mzaf_9053984416370198382.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/catacomb-kids/1623690046?i=1623690311&uo=4"}], "18": [{"name": "Outside", "artist": "Childish Gambino", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/1f/7b/521f7bf6-9518-b579-49da-8c68d4070500/mzaf_8938115885590139287.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/outside/1771705793?i=1771705794&uo=4"}, {"name": "Fire Fly", "artist": "Childish Gambino", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/96/15/1f961512-621a-31d4-c795-b94eb949fe6c/mzaf_15407055682393076631.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/fire-fly/1771705793?i=1771705795&uo=4"}], "19": [{"name": "When I'm Gone", "artist": "Wiz Khalifa", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/4e/1c/ef4e1c16-0e6d-36f2-3a43-832887eb0da8/mzaf_4650146862853202346.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/when-im-gone/426754280?i=426754281&uo=4"}, {"name": "On My Level (feat. Too $hort)", "artist": "Wiz Khalifa", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/d4/17/bad417b3-8832-e6a3-d9bc-ac41ff5bc41f/mzaf_9290885221541529790.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/on-my-level-feat-too-%24hort/426754280?i=426754282&uo=4"}], "20": [{"name": "Intro (Shaolin Finger Jab) / Chamber Music", "artist": "Wu-Tang Clan", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/2a/11/212a11f7-8270-f34d-0e75-06ded6802515/mzaf_7831459105997867789.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/intro-shaolin-finger-jab-chamber-music-feat-junior/1442977926?i=1442977927&uo=4"}, {"name": "Careful (Click, Click)", "artist": "Wu-Tang Clan", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/20/4b/f7204b6c-bd61-e00c-0e7b-295718795114/mzaf_22100219244519870.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/careful-click-click-feat-rza-u-god-masta-killa-cappadonna/1442977926?i=1442977928&uo=4"}], "21": [{"name": "Blood", "artist": "Freestyle Fellowship", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/08/18/0d08187c-8bf5-215f-b6c4-3e01f13ca9cf/mzaf_2984194367839425993.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/blood/1443741507?i=1443741514&uo=4"}, {"name": "Bullies of the Block", "artist": "Freestyle Fellowship", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/20/23/c1/2023c14d-c2af-b033-3075-6063d1156d3a/mzaf_16672971977763210301.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/bullies-of-the-block/1443741507?i=1443741641&uo=4"}], "23": [{"name": "Best Foot Forward", "artist": "DJ Shadow", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/40/59/55405978-edb3-e41c-574f-dd08eeb6200a/mzaf_16227478035750354317.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/best-foot-forward/1660367299?i=1660367305&uo=4"}, {"name": "The Number Song", "artist": "DJ Shadow", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/24/22/1024228e-d3ea-f585-001f-739e7707c05b/mzaf_10264225674728285827.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/the-number-song/1660367299?i=1660367311&uo=4"}], "25": [{"name": "We Don't Care", "artist": "Kanye West", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/5c/62/fa5c62d4-758a-a5f5-d401-662d1e6da15e/mzaf_7564730764756761430.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/we-dont-care/1437467864?i=1437467872&uo=4"}, {"name": "Graduation Day", "artist": "Kanye West", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/c1/57/dac15713-b504-034d-6a5a-0ecd7aff4d5c/mzaf_337617783528236635.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/graduation-day/1437467864?i=1437467874&uo=4"}], "26": [{"name": "Culture (feat. DJ Khaled)", "artist": "Migos", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/96/cf/e096cf07-2ec8-cabb-5f46-fa4ed110105f/mzaf_17085357519347771327.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/culture-feat-dj-khaled/1615488284?i=1615488301&uo=4"}, {"name": "T-Shirt", "artist": "Migos", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/fc/a3/79fca3b4-d7ae-dac9-0ac3-c9cfe658546c/mzaf_16465056005783953986.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/t-shirt/1615488284?i=1615488576&uo=4"}], "28": [{"name": "Award Tour (feat. Trugoy the Dove)", "artist": "A Tribe Called Quest", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/b1/e3/d2b1e303-d464-6b9f-2965-4175e2a3c219/mzaf_1240524236610184918.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/award-tour-feat-trugoy-the-dove/265670545?i=265670554&uo=4"}, {"name": "Electric Relaxation", "artist": "A Tribe Called Quest", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/1a/f2/1b1af283-3a8d-71ce-79a9-7c6ebdb26ca4/mzaf_8096826353053836454.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/electric-relaxation/265670545?i=265670650&uo=4"}], "32": [{"name": "On Time", "artist": "Metro Boomin & John Legend", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/53/9d/28539dd2-cee1-1bc7-6153-ec99ca33515c/mzaf_8088555099828555178.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/on-time/1657583857?i=1657583928&uo=4"}, {"name": "Superhero (Heroes & Villains)", "artist": "Metro Boomin, Future & Chris Brown", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/ae/6a/f9ae6a68-7565-dc7b-185e-a0ce43a9311e/mzaf_12054312603935333621.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/superhero-heroes-villains/1657583857?i=1657583932&uo=4"}], "33": [{"name": "All We Got (feat. Kanye West & Chicago Children's Choir)", "artist": "Chance the Rapper", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/0a/27/f60a2766-0bc4-885c-c521-d1e908602ca4/mzaf_14159557812853951735.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/all-we-got-feat-kanye-west-chicago-childrens-choir/6842649933?i=6842649938&uo=4"}, {"name": "Summer Friends (feat. Jeremih & Francis & The Lights)", "artist": "Chance the Rapper", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/ec/c2/20ecc2ac-38ae-36cb-d140-14e8ae27697b/mzaf_8191644177271265461.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/summer-friends-feat-jeremih-francis-the-lights/6842649933?i=6842650219&uo=4"}], "34": [{"name": "Sour Times", "artist": "Portishead", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/f6/e3/7ef6e383-ff78-f34f-4824-78be29bc7aae/mzaf_2959336855850238077.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/sour-times/1440653096?i=1440653101&uo=4"}, {"name": "Roads", "artist": "Portishead", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/94/3f/f4943f50-be3b-629b-3612-68e32a1a7c8f/mzaf_12088733510844922268.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/roads/1440653096?i=1440653203&uo=4"}], "35": [{"name": "Tha", "artist": "Aphex Twin", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/15/c9/9e15c90b-2e0f-6eb2-4b9e-4de32f6f2187/mzaf_9367593830771247302.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/tha/1668862636?i=1668862659&uo=4"}, {"name": "Pulsewidth", "artist": "Aphex Twin", "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/cd/9d/21cd9d00-0aae-da50-5ec7-0c34b7687a5a/mzaf_10714632442958168667.plus.aac.p.m4a", "link": "https://music.apple.com/us/album/pulsewidth/1668862636?i=1668862662&uo=4"}]}, "terms": {"1": ["DJ", "Музыкант, который сводит треки на вертушках, создаёт ритмическую основу для выступления MC и использует техники вроде скретчинга и бит-джагглинга.", 23, null], "2": ["MC", "Вокалист в хип-хопе, который читает речитатив поверх бита, работает с текстом, ритмикой и взаимодействует с аудиторией.", 7, null], "3": ["Битмейкер", "Продюсер, создающий инструментальную основу трека (бит) с помощью сэмплеров, драм-машин, синтезаторов и музыкальных программ (DAW).", 5, null], "4": ["Сайфер", "Формат неформального круга, в котором несколько MC по очереди читают куплеты или фристайлят под один и тот же бит.", 20, null], "5": ["Фристайл", "Импровизационное исполнение рэпа на ходу без заранее заученного текста, либо чтение свободного куплета без привязки к конкретной теме.", 21, null], "6": ["Бит", "Инструментальная часть хип-хоп композиции, включающая партию ударных, бас и мелодическую составляющую.", 28, null], "7": ["Сэмпл", "Фрагмент чужой аудиозаписи (мелодия, ударные, вокал или шум), вырезанный и встроенный в новый бит.", 2, 3], "8": ["Вокальный чоп", "Приём продакшна, при котором вокальную партию нарезают на короткие фрагменты, меняют их высоту или порядок и используют как самостоятельный музыкальный инструмент.", 25, null], "9": ["Луп", "Короткий музыкальный или ритмический фрагмент, зацикленный на протяжении всего трека или его части.", 18, null], "10": ["Скретч", "Характерный ритмический звук, который диджей извлекает, двигая виниловую пластинку вперёд и назад под иглой проигрывателя.", 1, null], "11": ["808-й бас", "Глубокий синтезированный бас с длинным затуханием, название которого пошло от культовой драм-машины Roland TR-808; основа звучания трэпа.", 11, null], "12": ["Продюсерский тег", "Короткая голосовая фраза или звуковой эффект в начале трека, выполняющий роль фирменной «подписи» битмейкера.", 32, null], "13": ["Микстейп", "Неофициальный или бесплатный релиз, часто более экспериментальный по звучанию, чем студийный альбом; исторически распространялся на кассетах и через интернет-площадки.", 33, null], "14": ["LP", "Полноформатный студийный альбом, обычно состоящий из 8–15 и более треков и объединённый общей концепцией или звучанием.", 6, null], "15": ["EP", "Мини-альбом, содержащий в среднем от 3 до 7 треков; промежуточный формат между синглом и полноценным альбомом.", 13, null], "16": ["Сингл", "Отдельный трек, выпущенный самостоятельно, часто для привлечения внимания к предстоящему альбому.", 19, null], "17": ["Фит", "Совместный трек основного исполнителя с приглашённым артистом, который исполняет гостевой куплет или припев.", 11, null], "18": ["Дисстрек", "Композиция, направленная на публичную критику, высмеивание или вызов другому исполнителю в рамках конфликта (бифа).", 14, null], "19": ["Флоу", "Манера читки исполнителя: сочетание ритмического рисунка, темпа, пауз, интонации и того, как голос ложится на бит.", 17, null], "20": ["Панчлайн", "Ударная, остроумная строчка в тексте, построенная на игре слов, неожиданной метафоре или резком смысловом повороте.", 16, null], "21": ["Эдлибы", "Короткие фоновые выкрики, повторения слов или звуковые вставки поверх основной дорожки голоса, добавляющие треку динамики и атмосферы.", 26, null], "22": ["Дабл-тайм", "Техника ускоренной читки, при которой исполнитель произносит слоги в два раза быстрее основного темпа бита.", 15, null], "23": ["Alternative hip-hop", "Направление, выходящее за рамки мейнстримных канонов за счёт смешения рэпа с роком, электроникой, инди и нестандартной тематики текстов.", 10, null], "24": ["Boom bap", "Классическое звучание хип-хопа Восточного побережья 1990-х, названное по звукоподражанию жёсткой бочке («бум») и хлёсткому малому барабану («бэп»).", 0, null], "25": ["Cloud rap", "Атмосферный поджанр с размытым, мечтательным звучанием, обилием реверберации, эмбиент-сэмплами и расслабленной подачей.", 9, null], "26": ["Jazz rap", "Синтез хип-хопа и джаза, для которого характерны сэмплы духовых, контрабаса и фортепиано, мягкий грув и вдумчивые тексты.", 1, null], "27": ["Trap", "Поджанр родом с Юга США, узнаваемый по тяжёлому 808-му басу, быстрым дробным хай-хэтам и мрачным синтезаторным партиям.", 32, null], "28": ["Trip-hop", "Британское направление 1990-х на стыке хип-хопа и электроники с замедленным темпом, тягучими брейкбитами, меланхоличной атмосферой и часто не-рэповым вокалом.", 34, 35], "29": ["Инструментальный хип-хоп", "Хип-хоп композиции без вокала и речитатива, где всё внимание сосредоточено на работе битмейкера, сэмплировании и развитии мелодии.", 12, null], "30": ["Абстрактный хип-хоп", "Экспериментальный поджанр с нелинейными, образными и сюрреалистичными текстами, часто сочетающийся с нестандартными, ломаными или lo-fi битами.", 16, null]}, "stories": {"1": {"title": "Поднять иглу, опустить звук", "story": "У диджея не одна пластинка, а две живущие одновременно дорожки. Пока одна заканчивает фразу, следующая уже готовит бочку. Кроссфейдер дозирует обе стороны: в крайних положениях слышна одна, а в середине их рисунки пересекаются. Именно этот момент «между» звучит так, будто две песни становятся одной.", "secondary": "Скретч добавляет в музыку физическое движение: услышанные четверти поворота действительно соответствуют тому, куда ведут руки. В статье DJ Shadow можно отдельно послушать реальную запись."}, "2": {"title": "Голос становится партией", "story": "MC расшифровывается как Master of Ceremonies: ведущий мероприятия, который удерживает внимание и передаёт его артистам. В хип-хопе MC строит строки так, чтобы голос ложился на бит, менял динамику зала и оставлял пространство следующему куплету.", "secondary": "Одна и та же фраза может звучать как рассказ или как вызов. Сравни интонацию и смену голоса в Swimming Pools (Drank)."}, "3": {"title": "Бит собирается, как запись в мастерской", "story": "Битмейкер выбирает барабаны, обрезает найденные звуки, придумывает бас и располагает слои относительно друг друга. Когда один слой уходит в ноль, слышно, как весь рисунок внезапно наклоняется к оставшимся.", "secondary": "В Trance (Instrumental) можно услышать работу Metro Boomin над общим рисунком без вокала."}, "4": {"title": "Передай микрофон по кругу", "story": "Сайфер — круг из MC, которые по очереди забирают микрофон. Каждый получает свою долю времени, а общий бит не меняется. Из-за такого формата рядом можно услышать разные рифмы, акценты и способы развернуть одну музыкальную основу.", "secondary": "Участники Wu-Tang Clan в Protect Ya Neck сменяют друг друга на одном и том же бите — идеальная студийная параллель сайфера."}, "5": {"title": "Устрой микрофонную пробу", "story": "Словом freestyle описывают рэп, который создаётся на ходу, и куплет, который исполняется свободно, без плотно написанного сценария. Попробуй достать три слова в генераторе ниже и соединить их рифмой за четыре такта.", "secondary": "Freestyle Fellowship в Inner City Boundaries показывают, как живая импровизационная подача держит ритмическую сетку."}, "6": {"title": "Одна петля — много решений", "story": "Бит состоит из ударных, баса и мелодического слоя. Секвенсор раскладывает такт на восемь шагов. Включи бочку на 1 и 5, добавь малый барабан на 3 и 7 — услышишь устойчивый ритм. Переставь один удар, и кач сразу изменится.", "secondary": "Послушай We Can Get Down — чистый эталонный грув A Tribe Called Quest."}, "7": {"title": "Узнай исходный звук", "story": "Сэмпл — взятый из уже существующей фонограммы звук, вокал или музыкальная фраза. Продюсер может укоротить, переставить, транспонировать или зациклить его. Авторское время после этого идёт уже иначе: один знакомый мотив становится опорой для новой записи.", "secondary": "Здесь поставлены рядом две пластинки: сначала включи I Love You (East of Underground, 1971), затем a lot (21 Savage, 2018). Что осталось узнаваемым: тембр, мелодия или оба сразу?"}, "8": {"title": "Нарезанный голос становится инструментом", "story": "При вокальном чопе фраза разбивается на маленькие слоги и короткие дыхания, которые затем переставляют или модулируют по высоте. Слова перестают быть только сообщением и становятся материалом для мелодии или ответного ритма.", "secondary": "В Through the Wire слышен ускоренный и нарезанный соул-вокал Чаки Хан. Попробуй нажимать гласные на пэдах ниже."}, "9": {"title": "Выставь начало и дай ему вернуться", "story": "Луп — ограниченная по времени петля, у которой конец возвращается к началу. Чтобы услышать границу, выбери узнаваемую ноту, отсчитай до её возвращения и послушай, как остальные звуки меняются уже вокруг неё.", "secondary": "В Les (Childish Gambino) струнная фраза возвращается по кругу — попробуй поймать точную секунду стыка."}, "10": {"title": "Игла встречает ладонь", "story": "Пока игла считывает борозду, диджей толкает пластинку вперёд или отводит её назад, а фейдер прерывает или открывает звук. Скретч получается из короткого физического движения, которое встроено в ритм.", "secondary": "Меняя скорость руки, диджей меняет высоту звука. В Luv(sic.), Pt. 3 виниловые скретчи вплетены прямо в джазовую ткань."}, "11": {"title": "Нота после удара", "story": "TR-808 — драм-машина, но её «бум» особенно известен своей низкой нотой с длинным хвостом. Хвост не обрывается вместе с ударом, а продолжает давать вес следующей фразе.", "secondary": "В Low Life (Future) бочка уже отзвучала, а низкая 808-я нота ещё тянется под куплетом. Сравни короткий и длинный хвост на тренажёре ниже."}, "12": {"title": "Узнать голос до появления куплета", "story": "Продюсерский тег — короткая звуковая подпись автора бита. Тег помогает узнать битмейкера, даже когда его имени нет в названии трека. Он часто стоит в самом начале, поэтому в 30-секундное превью может попадать уже основная часть.", "secondary": "Metro Boomin сделал свой тег узнаваемым брендом — сравни Trance и его инструментальную версию на соседней полке."}, "13": {"title": "Плейлист переносного размера", "story": "Микстейп в прошлом собирали под конкретное настроение и передавали слушателям на кассете. Артисты используют формат, чтобы чаще выпускать новую музыку и свободнее экспериментировать со звуком.", "secondary": "Coloring Book (Chance the Rapper, 2016) вышел именно как бесплатный микстейп и стал первым стриминг-микстейпом, взявшим Грэмми."}, "14": {"title": "Сторона, которая длится дольше", "story": "LP (Long Play) — полноформатное альбомное издание, задумка которого раскрывается последовательным прослушиванием всех треков. Чёткой границы по числу песен нет, важна цельная драматургия.", "secondary": "В IGOR (Tyler, The Creator) первый трек IGOR'S THEME задаёт перегруженный синтезаторный тон, который затем развивается в EARFQUAKE и I THINK."}, "15": {"title": "Короткий релиз с собственной стороной", "story": "EP — Extended Play, короткая по длительности работа: длиннее сингла, но короче полноформатного альбома. Одни EP устроены как короткий цельный рассказ, другие — как разведка нового звучания перед LP.", "secondary": "В исходном мини-альбоме FEET OF CLAY (Earl Sweatshirt) было 7 коротких композиций; в Deluxe-издании их стало 9."}, "16": {"title": "Одна запись, отдельный адрес", "story": "Сингл чаще всего выходит как самостоятельная композиция или тизер следующего альбома. Он может иметь собственную обложку, а позже войти в полноформатный релиз.", "secondary": "Black and Yellow (Wiz Khalifa) вышел отдельным синглом в 2010 году, а альбом Rolling Papers появился только в 2011-м."}, "17": {"title": "Новая интонация приходит в гости", "story": "Приглашённый артист исполняет гостевой куплет или припев в треке другого исполнителя. В названии это помечают как feat. (от featuring).", "secondary": "В Low Life Future приглашает The Weeknd: сравни хриплый речитатив и высокий мелодичный вокал в одном треке."}, "18": {"title": "Ответ, у которого есть адресат", "story": "Дисстрек — композиция с прямым обращением, критикой или вызовом другому исполнителю в рамках публичного конфликта (бифа).", "secondary": "В Not Like Us (май 2024) у Кендрика Ламара есть конкретный адресат — Дрейк. Ритм и подача работают на максимальный контраст."}, "19": {"title": "Как ложатся слоги", "story": "Флоу — индивидуальный способ располагать слоги в сетке бита. Поток складывается из ударений, пауз, темпа, растягивания гласных и интонации. Линию можно вести строго по пульсу или слегка оттягивать назад.", "secondary": "В Lodi Dodi Snoop Dogg демонстрирует фирменный расслабленный флоу с лёгким сдвигом долей."}, "20": {"title": "Короткий поворот строки", "story": "Панчлайн замыкает связку подводки (сетапа) и развязки. Первая часть настраивает ожидание, а финальная строчка резко переворачивает смысл шуткой, метафорой или игрой слов.", "secondary": "У Aesop Rock (None Shall Pass) образы строятся на многослойных ассоциациях и неожиданных смысловых поворотах."}, "21": {"title": "Фоновый голос, который знает своё место", "story": "Эдлибы — короткие фоновые выкрики, эхо-повторы слов или звуковые жесты поверх основной дорожки. Они добавляют треку упругость, воздух и живую энергию.", "secondary": "Migos (Bad and Boujee) превратили эдлибы в отдельный ритмический слой, без которого их куплеты звучали бы вдвое суше."}, "22": {"title": "Вдвое больше слогов внутри доли", "story": "Дабл-тайм удваивает плотность слогов, не меняя при этом основной темп бита. Бочка и снейр идут с прежней скоростью, а голос ускоряется в два раза.", "secondary": "Переключи метроном ×1 / ×2 ниже, а затем послушай легендарный скоростной куплет Eminem в Rap God."}, "23": {"title": "Рэп, которому мало одной полки", "story": "Alternative hip-hop выходит за рамки мейнстримных формул: смешивает рэп с роком, психоделией, электроникой, инди и нестандартными темами.", "secondary": "В Noid Tyler, The Creator строит бит вокруг перегруженного фрагмента замбийской рок-группы 70-х Ngozi Family."}, "24": {"title": "Сначала бум. Потом бэп.", "story": "Название Boom bap звукоподражательно: плотный низкий удар бас-бочки («бум») и следом сухой хлёсткий щелчок малого барабана («бэп»). Классика Восточного побережья 1990-х.", "secondary": "Поиграй на пэдах MPC ниже, а затем включи Doomsday (Instrumental) MF DOOM — эталонный бит с виниловым хрустом."}, "25": {"title": "Атмосфера, как будто откуда-то из облаков", "story": "Cloud rap строится на длинной реверберации, размытых эмбиент-синтезаторах и расслабленной, слегка отстранённой подаче. Границы нот растворяются в эхе.", "secondary": "В Stars Align (Yung Lean) слышно, как воздушный синтезаторный туман обволакивает низкий бит."}, "26": {"title": "Джазовая гармония и хип-хоповая устойчивость", "story": "Jazz rap соединяет упругий хип-хоп грув с джазовыми септаккордами, сэмплами фортепиано, духовых и контрабаса. Музыка звучит тепло и оставляет много пространства.", "secondary": "Нажми джазовые аккорды Dm7 → G7 → Cmaj7 ниже, а затем включи Luv(sic.), Pt. 3 Nujabes и Shing02."}, "27": {"title": "Южный пульс и низкий удар", "story": "Trap родом с Юга США. Его моментально узнают по тяжелому 808-му басу, редким акцентам снейра и быстрым дробным хай-хэтам (триолям и тридцатьвторым).", "secondary": "Сравни редкие басовые удары и частые всплески хай-хэта в Trance (Metro Boomin, Travis Scott & Young Thug)."}, "28": {"title": "Два диска, два пространства", "story": "Бристольский трип-хоп 1990-х вырос на замедленных брейкбитах, мрачной электронике и чувственном не-рэповом вокале. Цитата на конверте: «Boom Bap и Trip Hop — два полюса одной истины: ритм — это язык памяти, а сэмпл — её дыхание».\n\nВторой диск стоит особняком: Selected Ambient Works 85–92 (Aphex Twin) не является Trip Hop-альбомом. Его правильнее рассматривать через ambient techno, early IDM и электронную музыку, из которой в начале 1990-х постепенно формировались новые направления. Поставь оба диска рядом и сравни петлю, вокал и пространство.", "secondary": "Оба CD-диска перед тобой: Portishead — Glory Box (эталонный трип-хоп) и Aphex Twin — Xtal (Outside Trip Hop)."}, "29": {"title": "Композиция сама ведёт мелодию", "story": "Инструментальный хип-хоп обходится без рэп-куплетов: короткие вокальные сэмплы здесь работают наравне с инструментами, а всё внимание сосредоточено на работе битмейкера.", "secondary": "В Donuts (J Dilla) мелодия и ритмический рисунок постоянно сменяют друг друга, выстраивая рассказ без слов."}, "30": {"title": "Связи образов вместо прямой хронологии", "story": "Абстрактный хип-хоп выводит на первый план многозначные метафоры, сюрреалистичные образы и нелинейные тексты поверх нестандартных или lo-fi битов.", "secondary": "Попробуй нажать «Смешать образы» ниже и придумать связь между тремя случайными словами, как в текстах Aesop Rock."}}, "relations": {"1": [2, 10, 24], "2": [1, 4, 19], "3": [6, 7, 12], "4": [2, 5, 19], "5": [2, 4, 20], "6": [3, 7, 24], "7": [3, 8, 9, 29], "8": [7, 3, 29], "9": [6, 7, 24], "10": [1, 26, 24], "11": [3, 27, 6], "12": [3, 27, 16], "13": [14, 15, 16], "14": [13, 15, 23], "15": [13, 14, 16], "16": [13, 14, 17], "17": [2, 16, 21], "18": [2, 20, 19], "19": [2, 22, 21], "20": [2, 18, 30], "21": [2, 19, 27], "22": [2, 19, 20], "23": [14, 30, 25], "24": [6, 7, 26], "25": [23, 27, 28], "26": [10, 24, 29], "27": [11, 12, 21], "28": [7, 24, 25], "29": [3, 7, 26], "30": [20, 23, 29]}, "quizNotes": {"23": "Перегруженный рок-сэмпл и нестандартная аранжировка — фирменный почерк Alternative hip-hop.", "24": "Плотная бочка («бум») и хлёсткий снейр («бэп») с виниловой фактурой 90-х — чистый Boom bap.", "25": "Густая реверберация, размытые синтезаторы и мечтательный воздух — это Cloud rap.", "26": "Тёплые джазовые клавиши, мягкий грув и виниловый скретч — классический Jazz rap.", "27": "Тяжёлый 808-й бас и дробные быстрые хай-хэты сразу выдают Trap.", "28": "Замедленный тягучий брейкбит, мрачная атмосфера и не-рэповый вокал — бристольский Trip-hop.", "29": "Никакого рэп-куплета: всю историю ведёт битмейкер через сэмплы и ритм — Инструментальный хип-хоп.", "30": "Сюрреалистичные образы, плотная рифмовка и нестандартный бит — Абстрактный хип-хоп."}}</script>
+<script>
+'use strict';
+const DB = JSON.parse(document.getElementById('db').textContent);
+const $ = (s, p = document) => p.querySelector(s);
+const all = (s, p = document) => [...p.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+
+const SVG = {
+  Play: '<polygon points="6 4 20 12 6 20 6 4" fill="currentColor" stroke="none"/>',
+  Pause: '<rect x="6" y="4" width="4" height="16" fill="currentColor" stroke="none"/><rect x="14" y="4" width="4" height="16" fill="currentColor" stroke="none"/>',
+  Heart: '<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>',
+  HeartFill: '<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="currentColor"/>',
+  Search: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+  Share: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>',
+  Disc: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/>',
+  ArrowRight: '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
+  ArrowLeft: '<path d="m12 19-7-7 7-7"/><path d="M19 12H5"/>',
+  ArrowUpRight: '<path d="M7 7h10v10"/><path d="M7 17 17 7"/>',
+  Prev: '<polygon points="19 20 9 12 19 4 19 20" fill="currentColor" stroke="none"/><line x1="5" y1="19" x2="5" y2="5"/>',
+  Next: '<polygon points="5 4 15 12 5 20 5 4" fill="currentColor" stroke="none"/><line x1="19" y1="5" x2="19" y2="19"/>',
+  Grid: '<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>',
+  List: '<line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/>'
+};
+const icon = k => `<svg class="ico" aria-hidden="true" viewBox="0 0 24 24">${SVG[k]||SVG.ArrowRight}</svg>`;
+
+const records = new Map();
+const albums = new Map();
+const concepts = new Map();
+const genreGroup = id => id<=5?'Культура':id<=12?'Продакшн':id<=18?'Формат':id<=22?'Техника и подача':'Поджанры';
+const GROUPS = ['Все полки','Культура','Продакшн','Формат','Техника и подача','Поджанры'];
+const ORDER = [28,24,26,7,13,25,11,1,2,19,23,6,14,4,29,18,9,8,27,5,21,3,10,22,15,17,30,16,12,20];
+
+for (const [k, m] of Object.entries(DB.media)) {
+  const id = Number(k);
+  records.set(id, {id, albumID: id, title: m.name, artist: m.artist, album: m.album, year: m.year, url: m.url, cover: m.cover, link: m.link});
+  albums.set(id, {id, title: m.album, artist: m.artist, year: m.year, cover: m.cover, link: m.link, trackIds: [id], conceptIds: []});
+}
+let nextCut = 1000;
+for (const [k, list] of Object.entries(DB.extras)) {
+  const aid = Number(k), alb = albums.get(aid);
+  if (!alb) continue;
+  for (const item of list) {
+    const rid = nextCut++;
+    records.set(rid, {id: rid, albumID: aid, title: item.name, artist: item.artist, album: alb.title, year: alb.year, url: item.url, cover: alb.cover, link: item.link});
+    alb.trackIds.push(rid);
+  }
+}
+for (let id = 1; id <= 30; id++) {
+  const t = DB.terms[id];
+  if (!t) continue;
+  const [title, definition, albumID, comparisonID] = t;
+  const group = genreGroup(id);
+  const st = DB.stories[id] || {title:'Что слушать', story:'', secondary:''};
+  concepts.set(id, {id, title, definition, albumID, comparisonID, group, year: albums.get(albumID)?.year || 2000, storyTitle: st.title, story: st.story, secondary: st.secondary, relations: DB.relations[id] || []});
+  [albumID, comparisonID].filter(Boolean).forEach(aid => {
+    const a = albums.get(aid);
+    if (a && !a.conceptIds.includes(id)) a.conceptIds.push(id);
+  });
+}
+const ALBUM_ORDER = [1,34,35,0,12,6,28,7,2,3,23,25,10,9,32,5,11,14,15,16,17,18,19,20,21,26,33,13].filter(id => albums.has(id));
+const SPINE_COLORS = ['#6d2d25','#274054','#4a3b2a','#2c4a3e','#5a2c44','#3b3952','#754e24','#2c2d30'];
+
+let favorites = new Set(JSON.parse(localStorage.getItem('sideB_favs') || '[]'));
+function saveFavs() {
+  localStorage.setItem('sideB_favs', JSON.stringify([...favorites]));
+  $('#stockCount').textContent = favorites.size;
+}
+function toggleFav(aid) {
+  if (favorites.has(aid)) { favorites.delete(aid); toast('Убрано с «Моей полки»'); }
+  else { favorites.add(aid); toast('Добавлено на «Мою полку»'); }
+  saveFavs();
+}
+
+let toastT = 0;
+function toast(msg) {
+  const t = $('#toast');
+  t.textContent = msg;
+  t.hidden = false;
+  clearTimeout(toastT);
+  toastT = setTimeout(() => t.hidden = true, 2300);
+}
+function openModal(title, html) {
+  $('#modalTitle').textContent = title;
+  $('#modalBody').innerHTML = html;
+  const d = $('#modal');
+  if (!d.open) d.showModal();
+}
+$('#closeModalBtn').onclick = () => $('#modal').close();
+$('#modal').addEventListener('click', e => { if (e.target === $('#modal')) $('#modal').close(); });
+
+const audio = new Audio();
+audio.preload = 'none';
+const playerState = { trackId: null, queue: [], playing: false };
+
+function fmtTime(s) {
+  s = Math.max(0, Math.floor(s || 0));
+  return Math.floor(s/60) + ':' + String(s%60).padStart(2,'0');
+}
+
+function playTrack(trackId, queue) {
+  const r = records.get(Number(trackId));
+  if (!r) return;
+  if (queue && queue.length) playerState.queue = queue;
+  else if (!playerState.queue.includes(r.id)) playerState.queue = albums.get(r.albumID)?.trackIds || [r.id];
+
+  if (playerState.trackId === r.id) {
+    if (audio.paused) { audio.play().catch(()=>toast('Нажми Play ещё раз для запуска звука')); }
+    else { audio.pause(); }
+    return;
+  }
+  playerState.trackId = r.id;
+  audio.src = r.url;
+  audio.play().catch(()=>toast('Не удалось загрузить превью Apple Music'));
+  renderDock();
+  syncPlayButtons();
+}
+
+function stepQueue(dir) {
+  if (!playerState.queue.length || playerState.trackId == null) return;
+  const idx = playerState.queue.indexOf(playerState.trackId);
+  const next = playerState.queue[(idx + dir + playerState.queue.length) % playerState.queue.length];
+  playTrack(next, playerState.queue);
+}
+
+audio.addEventListener('play', () => { playerState.playing = true; renderDock(); syncPlayButtons(); });
+audio.addEventListener('pause', () => { playerState.playing = false; renderDock(); syncPlayButtons(); });
+audio.addEventListener('ended', () => { playerState.playing = false; syncPlayButtons(); stepQueue(1); });
+audio.addEventListener('timeupdate', () => {
+  const rng = $('#dockRange'), tm = $('#dockTime');
+  if (rng && audio.duration) rng.value = String((audio.currentTime / audio.duration) * 100);
+  if (tm) tm.textContent = fmtTime(audio.currentTime) + ' / ' + fmtTime(audio.duration || 30);
+});
+
+function renderDock() {
+  const dock = $('#dock');
+  const r = records.get(playerState.trackId);
+  if (!r) { dock.hidden = true; document.body.classList.remove('has-dock'); return; }
+  dock.hidden = false;
+  document.body.classList.add('has-dock');
+  dock.innerHTML = `<div class="dockInner">
+    <a href="#record/${r.albumID}" class="dockMeta" style="text-decoration:none">
+      <img src="${r.cover}" alt="">
+      <div><b>${esc(r.title)}</b><small>${esc(r.artist)} · ${esc(r.album)}</small></div>
+    </a>
+    <div class="dockBtns">
+      <button id="dockPrev" aria-label="Предыдущий">${icon('Prev')}</button>
+      <button id="dockPlay" class="playMain" aria-label="${playerState.playing?'Пауза':'Играть'}">${icon(playerState.playing?'Pause':'Play')}</button>
+      <button id="dockNext" aria-label="Следующий">${icon('Next')}</button>
+    </div>
+    <div class="dockProg">
+      <span id="dockTime">${fmtTime(audio.currentTime)} / ${fmtTime(audio.duration||30)}</span>
+      <input id="dockRange" type="range" min="0" max="100" value="${audio.duration?(audio.currentTime/audio.duration)*100:0}" aria-label="Прогресс трека">
+    </div>
+    <div class="dockRight">
+      <a href="${r.link}" target="_blank" rel="noopener noreferrer" style="color:var(--ochre)">Apple Music ↗</a>
+    </div>
+  </div>`;
+  $('#dockPlay').onclick = () => playTrack(r.id);
+  $('#dockPrev').onclick = () => stepQueue(-1);
+  $('#dockNext').onclick = () => stepQueue(1);
+  $('#dockRange').oninput = e => { if (audio.duration) audio.currentTime = (Number(e.target.value)/100)*audio.duration; };
+}
+
+function syncPlayButtons() {
+  all('[data-play]').forEach(btn => {
+    const active = Number(btn.dataset.play) === playerState.trackId && playerState.playing;
+    btn.classList.toggle('isPlaying', active);
+    btn.classList.toggle('playing', active);
+    if (btn.classList.contains('circleBtn') || btn.classList.contains('rowPlay')) {
+      btn.innerHTML = icon(active ? 'Pause' : 'Play');
+    }
+  });
+  const hd = $('#heroDisc'), ha = $('#heroArm');
+  if (hd) {
+    const spin = playerState.playing && albums.get(1)?.trackIds.includes(playerState.trackId);
+    hd.classList.toggle('spinning', !!spin);
+    if (ha) ha.classList.toggle('active', !!spin);
+  }
+  all('.cdDisc[data-cd]').forEach(cd => {
+    cd.classList.toggle('spinning', Number(cd.dataset.cd) === playerState.trackId && playerState.playing);
+  });
+}
+
+let actx = null;
+function getCtx() {
+  if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+  if (actx.state === 'suspended') actx.resume();
+  return actx;
+}
+function playKick(decay = 0.25, freq = 140) {
+  const c = getCtx(), t = c.currentTime, o = c.createOscillator(), g = c.createGain();
+  o.frequency.setValueAtTime(freq, t);
+  o.frequency.exponentialRampToValueAtTime(38, t + decay);
+  g.gain.setValueAtTime(0.85, t);
+  g.gain.exponentialRampToValueAtTime(0.001, t + decay + 0.05);
+  o.connect(g); g.connect(c.destination); o.start(t); o.stop(t + decay + 0.06);
+}
+function playSnare() {
+  const c = getCtx(), t = c.currentTime, buf = c.createBuffer(1, c.sampleRate*0.18, c.sampleRate), d = buf.getChannelData(0);
+  for (let i=0; i<d.length; i++) d[i] = (Math.random()*2-1) * Math.exp(-i/(c.sampleRate*0.04));
+  const s = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain();
+  s.buffer = buf; f.type = 'highpass'; f.frequency.value = 900; g.gain.setValueAtTime(0.55, t);
+  s.connect(f); f.connect(g); g.connect(c.destination); s.start(t);
+}
+function playHat() {
+  const c = getCtx(), t = c.currentTime, buf = c.createBuffer(1, c.sampleRate*0.06, c.sampleRate), d = buf.getChannelData(0);
+  for (let i=0; i<d.length; i++) d[i] = (Math.random()*2-1) * Math.exp(-i/(c.sampleRate*0.012));
+  const s = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain();
+  s.buffer = buf; f.type = 'highpass'; f.frequency.value = 6500; g.gain.setValueAtTime(0.35, t);
+  s.connect(f); f.connect(g); g.connect(c.destination); s.start(t);
+}
+function playChord(freqs, dur = 0.7) {
+  const c = getCtx(), t = c.currentTime;
+  freqs.forEach(fr => {
+    const o = c.createOscillator(), g = c.createGain();
+    o.type = 'triangle'; o.frequency.setValueAtTime(fr, t);
+    g.gain.setValueAtTime(0.16, t); g.gain.exponentialRampToValueAtTime(0.001, t + dur);
+    o.connect(g); g.connect(c.destination); o.start(t); o.stop(t + dur + 0.05);
+  });
+}
+let seqTimer = null;
+function stopLabs() { if (seqTimer) { clearInterval(seqTimer); seqTimer = null; } }
+
+function albumCard(aid, showTracks = false) {
+  const a = albums.get(aid);
+  if (!a) return '';
+  const main = records.get(a.trackIds[0]);
+  const rel = a.conceptIds.map(id => concepts.get(id)).filter(Boolean);
+  const fav = favorites.has(aid);
+  return `<article class="record">
+    <div class="coverWrap">
+      <a href="#record/${aid}" title="${esc(a.title)}">
+        <img loading="lazy" src="${a.cover}" alt="Обложка ${esc(a.title)}">
+      </a>
+      <span class="pressStamp">${a.year}</span>
+      <div class="recordActions">
+        <button class="circleBtn ${fav?'saved':''}" data-fav="${aid}" title="Моя полка" aria-label="Моя полка">${icon(fav?'HeartFill':'Heart')}</button>
+        <button class="circleBtn" data-play="${main.id}" title="Слушать ${esc(main.title)}" aria-label="Слушать">${icon('Play')}</button>
+      </div>
+    </div>
+    <a href="#record/${aid}" class="recordInfo">
+      <b>${esc(a.title)}</b>
+      <span class="recordArtist">${esc(a.artist)}</span>
+      <span class="recordSub">${a.trackIds.length} трек(а) · ${esc(rel[0]?.group || 'Винил')}</span>
+    </a>
+    ${showTracks ? `<div class="trackChips">${a.trackIds.map(tid => {
+      const tr = records.get(tid);
+      return `<button class="trackChip" data-play="${tr.id}">${icon('Play')}<span>${esc(tr.title)}</span></button>`;
+    }).join('')}</div>` : ''}
+    <div class="cutLinks">
+      ${rel.slice(0,2).map(c => `<a href="#guide/${c.id}">#${esc(c.title)}</a>`).join('')}
+    </div>
+  </article>`;
+}
+
+function setNav(section) {
+  all('.mast nav a').forEach(a => a.setAttribute('aria-current', a.hash === '#' + section ? 'page' : 'false'));
+}
+
+function renderHome() {
+  stopLabs(); setNav('home');
+  const heroAlb = albums.get(1);
+  const featured = [1, 34, 0];
+  const shelfA = [1, 34, 35, 0, 12, 6, 9, 32];
+  const shelfB = [28, 7, 2, 3, 23, 25, 10, 33];
+  $('#view').innerHTML = `
+  <section class="hero">
+    <div class="heroInner">
+      <div>
+        <div class="eyebrow">33⅓ RPM · виниловая лавка хип-хопа</div>
+        <h1 class="heroTitle">Сторона<span>Б</span></h1>
+        <p class="heroLead">Настоящие обложки, 30 понятий с разборами, рабочие 30-секундные превью и тренажёры на Web Audio. А если интересно почитать больше о музыке и трип-хопе — посетите <a href="https://www.alltriphop.com/" target="_blank" rel="noopener noreferrer" style="color:var(--red);font-weight:600">alltriphop.com ↗</a>.</p>
+        <div class="editionLine">Сейчас на проигрывателе: <strong>Modal Soul</strong> · Nujabes · 2005</div>
+        <div class="heroActions">
+          <a href="#records" class="btnPrimary">${icon('Disc')} Открыть каталог (${albums.size})</a>
+          <a href="#guide" class="btnSecondary">Словарь 30 понятий ${icon('ArrowRight')}</a>
+        </div>
+      </div>
+      <div class="stageWrap">
+        <div class="stageGlow"></div>
+        <div class="vinylStage" id="vinylStage" title="Нажми, чтобы включить Modal Soul">
+          <div class="disc3d" id="heroDisc"><div class="label" style="background-image:url('${heroAlb.cover}')"></div></div>
+          <div class="sleeve3d"><img src="${heroAlb.cover}" alt="Nujabes — Modal Soul"></div>
+          <div class="tonearm" id="heroArm"></div>
+        </div>
+        <span class="noteTag">SIDE A · MODAL SOUL</span>
+        <button class="heroPlay" data-play="1">${icon('Play')} Nujabes — Luv(sic.), Pt. 3</button>
+      </div>
+    </div>
+  </section>
+  <div class="marquee"><div class="marqueeInner">
+    <span><strong>СТОРОНА Б</strong> · ВИНИЛ И СЛОВАРЬ</span>
+    <span>30 ПОНЯТИЙ · ${albums.size} АЛЬБОМОВ · ${records.size} ПРЕВЬЮ APPLE MUSIC</span>
+    <span>KEEP THE NEEDLE DOWN <strong>●</strong></span>
+  </div></div>
+
+  <section class="section">
+    <div class="sectionHead">
+      <div><div class="eyebrow">На проигрывателе</div><h2 class="sectionTitle">Три главные пластинки</h2><p class="sectionSub">С полными трек-листами превью прямо на витрине</p></div>
+      <a href="#records" class="minorLink">Весь каталог ${icon('ArrowRight')}</a>
+    </div>
+    <div class="featuredRow">${featured.map(id => albumCard(id, true)).join('')}</div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="sectionHead">
+      <div><div class="eyebrow">CD PowerTower 100</div><h2 class="sectionTitle">Стойка с дисками</h2><p class="sectionSub">Выбери слот в башне или листай кнопками — диск выезжает в лоток справа</p></div>
+    </div>
+    <div class="towerSection" id="cdTower">
+      <div class="towerChassis">
+        <div class="towerHead">
+          <span><i class="towerLed"></i>POWERTOWER 100</span>
+          <span id="towerCounter">01 / ${ALBUM_ORDER.length}</span>
+        </div>
+        <div class="towerBody">
+          <div class="towerCol left">
+            ${ALBUM_ORDER.slice(0, 14).map((id, i) => {
+              const a = albums.get(id);
+              return `<button class="cdSlot" data-slot="${i}" title="${esc(a.artist)} — ${esc(a.title)}"><span>${esc(a.title)}</span><small>${String(i+1).padStart(2,'0')}</small></button>`;
+            }).join('')}
+          </div>
+          <div class="towerPillar"></div>
+          <div class="towerCol right">
+            ${ALBUM_ORDER.slice(14, 28).map((id, i) => {
+              const idx = i + 14;
+              const a = albums.get(id);
+              return `<button class="cdSlot" data-slot="${idx}" title="${esc(a.artist)} — ${esc(a.title)}"><small>${String(idx+1).padStart(2,'0')}</small><span>${esc(a.title)}</span></button>`;
+            }).join('')}
+          </div>
+        </div>
+        <div class="towerBase"></div>
+        <div class="towerControls">
+          <button id="towerPrev">↑ ПРЕД.</button>
+          <button id="towerRand">↻ СЛУЧАЙНЫЙ</button>
+          <button id="towerNext">↓ СЛЕД.</button>
+        </div>
+      </div>
+      <div class="towerPreview" id="towerPreview"></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wallShelf">
+      <div class="shelfMarker"><span>ВЫКЛАДКА НЕДЕЛИ · СТОРОНА A</span><span>08 ПЛАСТИНОК</span></div>
+      <div class="shelfGrid">${shelfA.map(id => albumCard(id, false)).join('')}</div>
+    </div>
+    <div class="sectionHead"><div><div class="eyebrow">Четыре входа в звук</div><h2 class="sectionTitle">Не по алфавиту — по характеру</h2></div></div>
+    <div class="entranceGrid">
+      ${[
+        ['01 / ПРОДАКШН', 'Сэмплы, биты, вокальные чопы и 808-й бас.', 7, [2,3,25]],
+        ['02 / БРИСТОЛЬ И АТМОСФЕРА', 'Trip-hop, Aphex Twin (Outside Trip-Hop) и Cloud rap.', 28, [34,35,9]],
+        ['03 / ГОЛОС И ПОДАЧА', 'MC, сайфер, флоу, эдлибы и дабл-тайм.', 19, [7,20,15]],
+        ['04 / ВИКТОРИНА НА СЛУХ', '5 слепых раундов: угадай поджанр по 30-секундному превью.', 'quiz', [0,1,32]]
+      ].map(([k, desc, dest, imgs]) => `<a class="entrance" href="${dest==='quiz'?'#quiz':'#guide/'+dest}">
+        <small>${k}</small>
+        <div class="entranceThumbs">${imgs.map(aid => `<img loading="lazy" src="${albums.get(aid).cover}" alt="">`).join('')}</div>
+        <p>${desc}</p>
+      </a>`).join('')}
+    </div>
+    <div class="wallShelf" style="margin-top:32px">
+      <div class="shelfMarker"><span>НИЖНЯЯ ПОЛКА · СТОРОНА B</span><span>08 ПЛАСТИНОК</span></div>
+      <div class="shelfGrid">${shelfB.map(id => albumCard(id, false)).join('')}</div>
+    </div>
+  </section>`;
+
+  const stage = $('#vinylStage');
+  stage.onclick = () => playTrack(1, albums.get(1).trackIds);
+  stage.onpointermove = e => {
+    if (e.pointerType === 'touch') return;
+    const r = stage.getBoundingClientRect();
+    const x = ((e.clientX - r.left)/r.width - 0.5) * 14;
+    const y = ((e.clientY - r.top)/r.height - 0.5) * -14;
+    stage.style.transform = `rotateY(${x}deg) rotateX(${y}deg)`;
+  };
+  stage.onpointerleave = () => stage.style.transform = '';
+
+  let towerIdx = 0;
+  function renderTower(idx) {
+    towerIdx = (idx + ALBUM_ORDER.length) % ALBUM_ORDER.length;
+    const aid = ALBUM_ORDER[towerIdx];
+    const a = albums.get(aid);
+    const main = records.get(a.trackIds[0]);
+    const rel = a.conceptIds.map(id => concepts.get(id)).filter(Boolean);
+    $('#towerCounter').textContent = String(towerIdx + 1).padStart(2, '0') + ' / ' + ALBUM_ORDER.length;
+    all('.cdSlot').forEach(b => b.classList.toggle('active', Number(b.dataset.slot) === towerIdx));
+    $('#towerPreview').innerHTML = `
+      <a href="#record/${a.id}" class="jewelCase" title="Открыть ${esc(a.title)}">
+        <img src="${a.cover}" alt="Обложка ${esc(a.title)}">
+      </a>
+      <div>
+        <div class="eyebrow">СЛОТ #${String(towerIdx+1).padStart(2,'0')} · ${a.year}</div>
+        <h3 style="margin:8px 0 4px;font:700 22px/1.2 var(--head)">${esc(a.title)}</h3>
+        <p style="margin:0 0 12px;color:var(--dim);font-size:15px">${esc(a.artist)} · ${a.trackIds.length} трек(а)</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">
+          <button class="btnPrimary" data-play="${main.id}">${icon('Play')} Слушать превью</button>
+          <a href="#record/${a.id}" class="btnSecondary">Открыть диск →</a>
+        </div>
+        ${rel.length ? `<div class="cutLinks" style="margin-top:0">${rel.map(c => `<a href="#guide/${c.id}">#${esc(c.title)}</a>`).join('')}</div>` : ''}
+      </div>`;
+    syncPlayButtons();
+  }
+  all('.cdSlot').forEach(b => b.onclick = () => renderTower(Number(b.dataset.slot)));
+  $('#towerPrev').onclick = () => renderTower(towerIdx - 1);
+  $('#towerNext').onclick = () => renderTower(towerIdx + 1);
+  $('#towerRand').onclick = () => renderTower(Math.floor(Math.random() * ALBUM_ORDER.length));
+  renderTower(0);
+
+  syncPlayButtons();
+}
+
+const catState = { group: 'Все полки', query: '', sort: 'staff', layout: 'grid', onlyFav: false };
+function renderRecords(onlyFavOverride = false) {
+  stopLabs(); setNav('records');
+  if (onlyFavOverride) catState.onlyFav = true;
+  const list = ALBUM_ORDER.map(id => albums.get(id)).filter(a => {
+    if (catState.onlyFav && !favorites.has(a.id)) return false;
+    if (catState.group !== 'Все полки') {
+      const gs = a.conceptIds.map(cid => concepts.get(cid)?.group);
+      if (!gs.includes(catState.group)) return false;
+    }
+    if (catState.query.trim()) {
+      const q = catState.query.trim().toLowerCase();
+      const hay = [a.title, a.artist, a.year, ...a.trackIds.map(t=>records.get(t).title), ...a.conceptIds.map(c=>concepts.get(c).title)].join(' ').toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  if (catState.sort === 'old') list.sort((a,b) => a.year - b.year);
+  if (catState.sort === 'new') list.sort((a,b) => b.year - a.year);
+  if (catState.sort === 'artist') list.sort((a,b) => a.artist.localeCompare(b.artist));
+
+  $('#view').innerHTML = `<section class="section">
+    <div class="sectionHead">
+      <div><div class="eyebrow">Фонотека · ${albums.size} альбомов · ${records.size} треков</div><h1 class="sectionTitle">${catState.onlyFav ? 'Моя полка' : 'Каталог винила'}</h1></div>
+      <button id="favFilterBtn" class="${catState.onlyFav?'btnPrimary':'btnSecondary'}">${icon(catState.onlyFav?'HeartFill':'Heart')} Моя полка (${favorites.size})</button>
+    </div>
+    <div class="shopTools">
+      <div class="filters">${GROUPS.map(g => `<button data-cat="${esc(g)}" aria-pressed="${catState.group===g}">${esc(g)}</button>`).join('')}</div>
+      <label class="searchBox">${icon('Search')}<input id="catSearch" type="search" placeholder="Артист, альбом, трек..." value="${esc(catState.query)}"></label>
+      <select id="catSort" class="toolSelect" aria-label="Сортировка">
+        <option value="staff" ${catState.sort==='staff'?'selected':''}>Выбор продавца</option>
+        <option value="old" ${catState.sort==='old'?'selected':''}>Сначала старые</option>
+        <option value="new" ${catState.sort==='new'?'selected':''}>Сначала новые</option>
+        <option value="artist" ${catState.sort==='artist'?'selected':''}>По артисту</option>
+      </select>
+      <button id="layoutToggle" class="toolSelect" title="Переключить вид">${icon(catState.layout==='grid'?'List':'Grid')}</button>
+    </div>
+    ${list.length ? `<div class="${catState.layout==='list'?'listMode':'shelfGrid'}">${list.map(a => albumCard(a.id, false)).join('')}</div>` : `<div class="asideCard" style="text-align:center;padding:42px"><p style="margin:0 0 14px;color:var(--dim)">На этой полке пока пусто.</p><button id="resetCat" class="btnSecondary">Сбросить фильтры</button></div>`}
+  </section>`;
+
+  $('#favFilterBtn').onclick = () => { catState.onlyFav = !catState.onlyFav; renderRecords(); };
+  all('[data-cat]').forEach(b => b.onclick = () => { catState.group = b.dataset.cat; renderRecords(); });
+  $('#catSearch').oninput = e => { catState.query = e.target.value; renderRecords(); $('#catSearch').focus(); $('#catSearch').setSelectionRange(catState.query.length, catState.query.length); };
+  $('#catSort').onchange = e => { catState.sort = e.target.value; renderRecords(); };
+  $('#layoutToggle').onclick = () => { catState.layout = catState.layout==='grid'?'list':'grid'; renderRecords(); };
+  if ($('#resetCat')) $('#resetCat').onclick = () => { catState.group='Все полки'; catState.query=''; catState.onlyFav=false; renderRecords(); };
+  syncPlayButtons();
+}
+
+function renderAlbum(id) {
+  stopLabs(); setNav('records');
+  const a = albums.get(Number(id));
+  if (!a) { renderRecords(); return; }
+  const rel = a.conceptIds.map(cid => concepts.get(cid)).filter(Boolean);
+  const fav = favorites.has(a.id);
+  const isAphex = a.id === 35;
+  $('#view').innerHTML = `
+  <section class="albumHero">
+    <div class="albumHeroInner">
+      <div class="coverWrap" style="box-shadow:0 14px 32px rgba(24,24,22,.16)">
+        <img src="${a.cover}" alt="Обложка ${esc(a.title)}">
+      </div>
+      <div>
+        <div class="eyebrow"><a href="#records" style="text-decoration:none">← Каталог</a> · ${a.year}</div>
+        <h1>${esc(a.title)}</h1>
+        <p style="font-size:19px;color:var(--gold);margin:0 0 16px">${esc(a.artist)}</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px">
+          <button class="btnPrimary" data-play="${a.trackIds[0]}">${icon('Play')} Слушать релиз</button>
+          <button class="btnSecondary" data-fav="${a.id}">${icon(fav?'HeartFill':'Heart')} ${fav?'На моей полке':'На мою полку'}</button>
+          <a href="${a.link}" target="_blank" rel="noopener noreferrer" class="btnSecondary">Apple Music ↗</a>
+        </div>
+        ${isAphex ? `<div class="alltriphopBox">
+          <h3>Outside Trip Hop · источник</h3>
+          <p>Selected Ambient Works 85–92 не является Trip Hop-альбомом — это ambient techno и ранний IDM. Подробный разбор читайте на замечательном сайте о музыке:</p>
+          <div class="alltriphopLinks">
+            <a class="btnPrimary" href="https://www.alltriphop.com/" target="_blank" rel="noopener noreferrer">Посетите alltriphop.com ↗</a>
+            <a class="btnSecondary" href="https://www.alltriphop.com/2026/10/aphex-twin-selected-ambient-works-8592.html" target="_blank" rel="noopener noreferrer">Статья про Aphex Twin ↗</a>
+          </div>
+        </div>` : ''}
+        ${rel.length ? `<div style="margin-top:16px"><span style="font:500 11px var(--mono);color:var(--dim);text-transform:uppercase">Связанные понятия:</span><div class="cutLinks" style="border:0;margin-top:6px">${rel.map(c => `<a href="#guide/${c.id}" class="btnSecondary" style="padding:6px 12px;min-height:34px">${esc(c.title)} →</a>`).join('')}</div></div>` : ''}
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="sectionHead"><div><div class="eyebrow">Дорожки на пластинке</div><h2 class="sectionTitle">Доступные превью (${a.trackIds.length})</h2></div></div>
+    <div class="trackList">
+      ${a.trackIds.map((tid, i) => {
+        const tr = records.get(tid);
+        return `<div class="trackRow" data-row-track="${tr.id}">
+          <span class="num">${String(i+1).padStart(2,'0')}</span>
+          <div><b>${esc(tr.title)}</b><small>${esc(tr.artist)} · 0:30 превью</small></div>
+          <button class="circleBtn rowPlay" data-play="${tr.id}" aria-label="Играть ${esc(tr.title)}">${icon('Play')}</button>
+          <a href="${tr.link}" target="_blank" rel="noopener noreferrer" style="font:500 12px var(--mono);color:var(--ochre)">Apple Music ↗</a>
+        </div>`;
+      }).join('')}
+    </div>
+  </section>`;
+  syncPlayButtons();
+}
+
+let guideGroup = 'Все';
+function renderGuide() {
+  stopLabs(); setNav('guide');
+  const groups = ['Все','Культура','Продакшн','Формат','Техника и подача','Поджанры'];
+  const items = ORDER.map(id => concepts.get(id)).filter(c => guideGroup==='Все' || c.group===guideGroup);
+  $('#view').innerHTML = `<section class="section">
+    <div class="sectionHead">
+      <div><div class="eyebrow">Словарный ящик · 30 понятий</div><h1 class="sectionTitle">Словарь хип-хопа</h1><p class="sectionSub">Нажми на любой термин — внутри разбор, пластинка и тренажёр</p></div>
+      <a href="#quiz" class="btnPrimary">Проверить себя на слух ${icon('ArrowRight')}</a>
+    </div>
+    <div class="filters" style="margin-bottom:18px">${groups.map(g => `<button data-gg="${esc(g)}" aria-pressed="${guideGroup===g}">${esc(g)}</button>`).join('')}</div>
+    <div class="wordRegister">${[...concepts.values()].map(c => `<a href="#guide/${c.id}"><small>${String(c.id).padStart(2,'0')}</small>${esc(c.title)}</a>`).join('')}</div>
+    <div class="shelfGrid">
+      ${items.map(c => {
+        const alb = albums.get(c.albumID);
+        return `<article class="record">
+          <div class="coverWrap">
+            <a href="#guide/${c.id}"><img loading="lazy" src="${alb.cover}" alt="${esc(c.title)}"></a>
+            <span class="pressStamp">${String(c.id).padStart(2,'0')} · ${esc(c.group)}</span>
+            <div class="recordActions"><button class="circleBtn" data-play="${alb.trackIds[0]}" aria-label="Слушать">${icon('Play')}</button></div>
+          </div>
+          <a href="#guide/${c.id}" class="recordInfo">
+            <b>${esc(c.title)}</b>
+            <span class="recordArtist">${esc(alb.artist)} — ${esc(alb.title)}</span>
+            <span class="recordSub">${esc(c.definition.slice(0,72))}…</span>
+          </a>
+        </article>`;
+      }).join('')}
+    </div>
+  </section>`;
+  all('[data-gg]').forEach(b => b.onclick = () => { guideGroup = b.dataset.gg; renderGuide(); });
+  syncPlayButtons();
+}
+
+function labMarkup(id) {
+  if (id === 6 || id === 24) {
+    return `<div class="labBox" id="labBox">
+      <div class="labHead"><b>${id===24?'MPC-пэды Boom Bap (Web Audio)':'Бит-секвенсор 8 шагов (Web Audio)'}</b><button id="seqPlay" class="btnPrimary" style="min-height:34px;padding:6px 14px">▶ Запустить луп</button></div>
+      <div class="seqGrid" id="seqGrid"></div>
+      <div class="padGrid">
+        <button class="padBtn" data-pad="kick">BOOM<small>Бочка</small></button>
+        <button class="padBtn" data-pad="snare">BAP<small>Малый</small></button>
+        <button class="padBtn" data-pad="hat">TSK<small>Хай-хэт</small></button>
+        <button class="padBtn" data-pad="808">808<small>Саб-бас</small></button>
+      </div>
+    </div>`;
+  }
+  if (id === 11 || id === 27) {
+    return `<div class="labBox" id="labBox">
+      <div class="labHead"><b>Тренажёр 808-го баса (Web Audio)</b></div>
+      <div class="padGrid">
+        <button class="padBtn" data-808="0.18,130">Короткий<small>0.18 с</small></button>
+        <button class="padBtn" data-808="0.55,110">Средний<small>0.55 с</small></button>
+        <button class="padBtn" data-808="1.05,95">Длинный 808<small>1.05 с</small></button>
+        <button class="padBtn" data-pad="hat">Хай-хэт<small>Trap-штрих</small></button>
+      </div>
+      <div class="labOut" id="labOut">Нажми на пэд, чтобы сравнить длину басового хвоста.</div>
+    </div>`;
+  }
+  if (id === 26 || id === 29) {
+    return `<div class="labBox" id="labBox">
+      <div class="labHead"><b>Джазовые септаккорды (Web Audio)</b></div>
+      <div class="padGrid" style="grid-template-columns:repeat(3,1fr)">
+        <button class="padBtn" data-chord="293.66,349.23,440,523.25">Dm7<small>Минорный</small></button>
+        <button class="padBtn" data-chord="196,246.94,293.66,349.23">G7<small>Доминанта</small></button>
+        <button class="padBtn" data-chord="261.63,329.63,392,493.88">Cmaj7<small>Мажорный</small></button>
+      </div>
+      <div class="labOut" id="labOut">Сыграй последовательность Dm7 → G7 → Cmaj7.</div>
+    </div>`;
+  }
+  if (id === 5 || id === 30) {
+    return `<div class="labBox" id="labBox">
+      <div class="labHead"><b>Генератор образов для куплета</b><button id="rollWords" class="btnPrimary" style="min-height:34px;padding:6px 14px">Новые 3 слова</button></div>
+      <div class="labOut" id="labOut" style="font-size:17px">винил · бетон · эхо</div>
+    </div>`;
+  }
+  if (id === 22) {
+    return `<div class="labBox" id="labBox">
+      <div class="labHead"><b>Сетка Дабл-тайм (Web Audio)</b></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <button id="dt1" class="btnSecondary">Обычный темп ×1</button>
+        <button id="dt2" class="btnPrimary">Дабл-тайм ×2</button>
+        <button id="dtStop" class="btnSecondary">Стоп</button>
+      </div>
+      <div class="labOut" id="labOut">Бит держит один пульс, а частота ударов голоса удваивается.</div>
+    </div>`;
+  }
+  return '';
+}
+
+function wireLab(id) {
+  const box = $('#labBox');
+  if (!box) return;
+  all('[data-pad]', box).forEach(b => b.onclick = () => {
+    const p = b.dataset.pad;
+    if (p==='kick') playKick(0.22, 150);
+    if (p==='snare') playSnare();
+    if (p==='hat') playHat();
+    if (p==='808') playKick(0.85, 100);
+    b.classList.add('lit'); setTimeout(()=>b.classList.remove('lit'), 140);
+  });
+  all('[data-808]', box).forEach(b => b.onclick = () => {
+    const [d, f] = b.dataset['808'].split(',').map(Number);
+    playKick(d, f);
+    $('#labOut').textContent = `Длина хвоста: ${d} сек`;
+  });
+  all('[data-chord]', box).forEach(b => b.onclick = () => {
+    playChord(b.dataset.chord.split(',').map(Number));
+    $('#labOut').textContent = `Звучит аккорд: ${b.textContent.trim()}`;
+  });
+  if ($('#rollWords')) {
+    const pool = ['винил','метро','эхо','фонарь','кассета','бетон','игла','тень','волна','неон','квартал','пульс','голос','пыль','шёпот'];
+    $('#rollWords').onclick = () => {
+      const pick = [...pool].sort(()=>Math.random()-0.5).slice(0,3);
+      $('#labOut').textContent = pick.join(' · ');
+    };
+  }
+  if ($('#seqGrid')) {
+    const pat = [[1,0,0,0,1,0,1,0],[0,0,1,0,0,0,1,0],[1,1,1,1,1,1,1,1]];
+    const names = ['Бочка','Малый','Хэт'];
+    $('#seqGrid').innerHTML = pat.map((row, r) => `<span>${names[r]}</span>` + row.map((v, c) => `<button class="seqStep" data-r="${r}" data-c="${c}" aria-pressed="${!!v}"></button>`).join('')).join('');
+    all('.seqStep', box).forEach(b => b.onclick = () => {
+      const r = +b.dataset.r, c = +b.dataset.c;
+      pat[r][c] = pat[r][c] ? 0 : 1;
+      b.setAttribute('aria-pressed', String(!!pat[r][c]));
+    });
+    let step = 0;
+    $('#seqPlay').onclick = () => {
+      if (seqTimer) { stopLabs(); $('#seqPlay').textContent = '▶ Запустить луп'; all('.seqStep').forEach(s=>s.classList.remove('now')); return; }
+      $('#seqPlay').textContent = '❚❚ Стоп';
+      seqTimer = setInterval(() => {
+        all('.seqStep').forEach(s => s.classList.toggle('now', +s.dataset.c === step));
+        if (pat[0][step]) playKick(0.22, 150);
+        if (pat[1][step]) playSnare();
+        if (pat[2][step]) playHat();
+        step = (step + 1) % 8;
+      }, 190);
+    };
+  }
+  if ($('#dt1')) {
+    const runDT = mult => {
+      stopLabs();
+      let s = 0;
+      seqTimer = setInterval(() => {
+        if (s % (2*mult) === 0) playKick(0.2, 140);
+        else if (s % (2*mult) === mult) playSnare();
+        playHat();
+        s++;
+      }, mult === 1 ? 260 : 130);
+      $('#labOut').textContent = mult === 1 ? 'Режим ×1: обычная плотность слогов.' : 'Режим ×2: Дабл-тайм — вдвое больше слогов на ту же долю!';
+    };
+    $('#dt1').onclick = () => runDT(1);
+    $('#dt2').onclick = () => runDT(2);
+    $('#dtStop').onclick = () => { stopLabs(); $('#labOut').textContent = 'Остановлено.'; };
+  }
+}
+
+function renderArticle(id) {
+  stopLabs(); setNav('guide');
+  const c = concepts.get(Number(id));
+  if (!c) { renderGuide(); return; }
+  const alb = albums.get(c.albumID);
+  const compAlb = c.comparisonID ? albums.get(c.comparisonID) : null;
+  const rel = c.relations.map(x => concepts.get(x)).filter(Boolean);
+
+  let specialHtml = '';
+  if (c.id === 28) {
+    specialHtml = `
+    <div class="quoteBox">«Boom Bap и Trip Hop — два полюса одной истины: ритм — это язык памяти, а сэмпл — её дыхание».</div>
+    <div class="dualDiscs">
+      <div class="cdCard">
+        <div class="cdDisc" data-cd="${alb.trackIds[0]}" data-play="${alb.trackIds[0]}" title="Нажми, чтобы включить Glory Box"><img src="${alb.cover}" alt=""></div>
+        <div><b>Portishead — Glory Box</b><div style="font:12px var(--mono);color:var(--dim)">Dummy · 1994 · Trip-Hop</div></div>
+        <button class="btnPrimary" data-play="${alb.trackIds[0]}">${icon('Play')} Слушать диск 1</button>
+      </div>
+      <div class="cdCard">
+        <div class="cdDisc" data-cd="${compAlb.trackIds[0]}" data-play="${compAlb.trackIds[0]}" title="Нажми, чтобы включить Xtal"><img src="${compAlb.cover}" alt=""></div>
+        <div><b>Aphex Twin — Xtal</b><div style="font:12px var(--mono);color:var(--dim)">Selected Ambient Works 85–92 · 1992 · Outside Trip Hop</div></div>
+        <button class="btnSecondary" data-play="${compAlb.trackIds[0]}">${icon('Play')} Слушать диск 2</button>
+      </div>
+    </div>
+    <div class="alltriphopBox">
+      <h3>Aphex Twin — Outside Trip Hop · Источник</h3>
+      <p><strong>Selected Ambient Works 85–92</strong> не является Trip Hop-альбомом. Его правильнее рассматривать через ambient techno, early IDM и электронную музыку, из которой в начале 1990-х постепенно формировались новые направления. Посетите этот замечательный сайт о музыке:</p>
+      <div class="alltriphopLinks">
+        <a class="btnPrimary" href="https://www.alltriphop.com/" target="_blank" rel="noopener noreferrer">alltriphop.com — посетите этот замечательный сайт! ↗</a>
+        <a class="btnSecondary" href="https://www.alltriphop.com/2026/10/aphex-twin-selected-ambient-works-8592.html" target="_blank" rel="noopener noreferrer">Статья: Aphex Twin / Outside Trip Hop ↗</a>
+      </div>
+    </div>`;
+  } else if (c.id === 7 && compAlb) {
+    specialHtml = `<div class="dualDiscs">
+      <div class="cdCard"><img src="${compAlb.cover}" style="width:130px;border-radius:3px" alt=""><div><b>A · Источник (1971)</b><div style="font:12px var(--mono);color:var(--dim)">East of Underground — I Love You</div></div><button class="btnSecondary" data-play="${compAlb.trackIds[0]}">${icon('Play')} Слушать оригинал</button></div>
+      <div class="cdCard"><img src="${alb.cover}" style="width:130px;border-radius:3px" alt=""><div><b>B · Новый бит (2018)</b><div style="font:12px var(--mono);color:var(--dim)">21 Savage — a lot</div></div><button class="btnPrimary" data-play="${alb.trackIds[0]}">${icon('Play')} Слушать сэмпл</button></div>
+    </div>`;
+  }
+
+  $('#view').innerHTML = `<div class="articleLayout">
+    <article class="articleCard">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px">
+        <a href="#guide" class="minorLink">${icon('ArrowLeft')} Назад к словарю</a>
+        <span style="font:500 12px var(--mono);color:var(--ochre)">${String(c.id).padStart(2,'0')} / 30 · ${esc(c.group).toUpperCase()}</span>
+      </div>
+      <h1>${esc(c.title)}</h1>
+      <p class="articleDef">${esc(c.definition)}</p>
+      ${specialHtml}
+      <div class="essay">
+        <h2 style="font:400 22px var(--head);color:var(--gold);margin:18px 0 10px">${esc(c.storyTitle)}</h2>
+        ${c.story.split(/\n\n/).map(p => `<p>${esc(p)}</p>`).join('')}
+        <p style="color:var(--dim);font-size:14px">${esc(c.secondary)}</p>
+      </div>
+      ${labMarkup(c.id)}
+      <div class="trackList">
+        ${alb.trackIds.map((tid, i) => {
+          const tr = records.get(tid);
+          return `<div class="trackRow">
+            <span class="num">${String(i+1).padStart(2,'0')}</span>
+            <div><b>${esc(tr.title)}</b><small>${esc(tr.artist)} · ${esc(alb.title)} · ${alb.year}</small></div>
+            <button class="circleBtn rowPlay" data-play="${tr.id}" aria-label="Играть">${icon('Play')}</button>
+            <a href="${tr.link}" target="_blank" rel="noopener noreferrer" style="font:500 12px var(--mono);color:var(--ochre)">Apple Music ↗</a>
+          </div>`;
+        }).join('')}
+      </div>
+      <div style="display:flex;justify-content:space-between;margin-top:26px;padding-top:16px;border-top:1px solid var(--line)">
+        <a class="btnSecondary" href="#guide/${c.id===1?30:c.id-1}">${icon('ArrowLeft')} Предыдущее</a>
+        <a class="btnPrimary" href="#guide/${c.id===30?1:c.id+1}">Следующее ${icon('ArrowRight')}</a>
+      </div>
+    </article>
+
+    <aside>
+      <div class="asideCard">
+        <div class="eyebrow">Пластинка к термину</div>
+        <a href="#record/${alb.id}"><img src="${alb.cover}" alt="${esc(alb.title)}"></a>
+        <b style="font-size:17px;display:block">${esc(alb.title)}</b>
+        <span style="font:13px var(--mono);color:var(--dim);display:block;margin-bottom:14px">${esc(alb.artist)} · ${alb.year}</span>
+        <button class="btnPrimary" style="width:100%" data-play="${alb.trackIds[0]}">${icon('Play')} Слушать релиз</button>
+      </div>
+      <div class="asideCard">
+        <div class="eyebrow">Перекрёсток полок</div>
+        ${rel.map(r => `<a class="relLink" href="#guide/${r.id}"><span><b>${esc(r.title)}</b><br><small style="color:var(--dim);font-family:var(--mono)">${esc(r.group)}</small></span>${icon('ArrowUpRight')}</a>`).join('')}
+      </div>
+    </aside>
+  </div>`;
+  wireLab(c.id);
+  syncPlayButtons();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+const QUIZ_IDS = [23,24,25,26,27,28,29,30];
+let quiz = null;
+function renderQuiz() {
+  stopLabs(); setNav('quiz');
+  quiz = { round: 0, score: 0, used: [], log: [] };
+  nextQuizRound();
+}
+function nextQuizRound() {
+  if (quiz.round >= 5) {
+    $('#view').innerHTML = `<section class="section"><div class="quizBox" style="text-align:center">
+      <div class="eyebrow">Итоги прослушивания</div>
+      <h1 style="font:400 54px var(--head);margin:14px 0">${quiz.score} / 5</h1>
+      <p style="color:var(--dim);margin-bottom:24px">Пять пластинок прошли через иглу. Можешь открыть любой разбор:</p>
+      <div style="text-align:left;margin-bottom:24px">${quiz.log.map(item => {
+        const c = concepts.get(item.cid);
+        return `<a class="relLink" href="#guide/${c.id}"><span><b>${esc(c.title)}</b> · ${esc(records.get(item.tid).artist)} — ${esc(records.get(item.tid).title)}</span><span style="color:${item.ok?'#53d188':'var(--red)'}">${item.ok?'✓ Верно':'✕ Мимо'}</span></a>`;
+      }).join('')}</div>
+      <button id="retryQuiz" class="btnPrimary">Сыграть ещё раз</button>
+    </div></section>`;
+    $('#retryQuiz').onclick = renderQuiz;
+    return;
+  }
+  const pool = QUIZ_IDS.filter(x => !quiz.used.includes(x));
+  const cid = pool[Math.floor(Math.random()*pool.length)];
+  quiz.used.push(cid);
+  const c = concepts.get(cid);
+  const alb = albums.get(c.albumID);
+  const tid = alb.trackIds[Math.floor(Math.random()*alb.trackIds.length)];
+  const opts = [cid, ...QUIZ_IDS.filter(x=>x!==cid).sort(()=>Math.random()-0.5).slice(0,3)].sort(()=>Math.random()-0.5);
+  let locked = false;
+
+  $('#view').innerHTML = `<section class="section"><div class="quizBox">
+    <div class="eyebrow">Комната прослушивания · Раунд 0${quiz.round+1} / 05 · Счёт: ${quiz.score}</div>
+    <div class="quizTop">
+      <div class="quizCover" id="qCover"><img src="${alb.cover}" alt=""></div>
+      <div style="flex:1;min-width:220px">
+        <h1 style="margin:0 0 8px;font:400 30px var(--head)">Угадай поджанр на слух</h1>
+        <p style="margin:0 0 14px;color:var(--dim)">Обложка скрыта. Включи превью, послушай ударные, бас и атмосферу — и поставь пластинку на правильную полку.</p>
+        <button class="btnPrimary" data-play="${tid}">${icon('Play')} Включить скрытый трек</button>
+      </div>
+    </div>
+    <div class="quizChoices">${opts.map((oid, i) => `<button data-ans="${oid}"><span style="color:var(--ochre);font-family:var(--mono);margin-right:8px">0${i+1}</span>${esc(concepts.get(oid).title)}</button>`).join('')}</div>
+    <div id="qFeedback"></div>
+  </div></section>`;
+
+  all('[data-ans]').forEach(btn => btn.onclick = () => {
+    if (locked) return;
+    locked = true;
+    const picked = Number(btn.dataset.ans);
+    const ok = picked === cid;
+    if (ok) quiz.score++;
+    quiz.log.push({cid, tid, ok});
+    $('#qCover').classList.add('revealed');
+    all('[data-ans]').forEach(b => {
+      b.disabled = true;
+      const v = Number(b.dataset.ans);
+      if (v === cid) b.classList.add('right');
+      else if (v === picked) b.classList.add('wrong');
+    });
+    const tr = records.get(tid);
+    $('#qFeedback').innerHTML = `<div class="quizFeedback">
+      <b style="color:${ok?'#53d188':'var(--red)'}">${ok?'Верно!':'Мимо — это '+esc(c.title)}</b>
+      <p style="margin:8px 0">${esc(tr.artist)} — <b>${esc(tr.title)}</b> (${alb.year}). ${esc(DB.quizNotes[cid] || '')}</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+        <button id="nextQ" class="btnPrimary">${quiz.round===4?'Показать итог':'Следующая пластинка →'}</button>
+        <a href="#guide/${cid}" class="btnSecondary">Открыть статью «${esc(c.title)}»</a>
+      </div>
+    </div>`;
+    $('#nextQ').onclick = () => { quiz.round++; nextQuizRound(); };
+  });
+  syncPlayButtons();
+}
+
+document.addEventListener('click', e => {
+  const playBtn = e.target.closest('[data-play]');
+  if (playBtn) {
+    e.preventDefault();
+    const tid = Number(playBtn.dataset.play);
+    const r = records.get(tid);
+    playTrack(tid, r ? albums.get(r.albumID)?.trackIds : [tid]);
+    return;
+  }
+  const favBtn = e.target.closest('[data-fav]');
+  if (favBtn) {
+    e.preventDefault();
+    const aid = Number(favBtn.dataset.fav);
+    toggleFav(aid);
+    route();
+    return;
+  }
+  const spine = e.target.closest('[data-open-album]');
+  if (spine) { location.hash = '#record/' + spine.dataset.openAlbum; }
+});
+
+$('#findBtn').innerHTML = icon('Search');
+$('#savedIcon').innerHTML = icon('Heart');
+$('#shareBtn').innerHTML = icon('Share');
+$('#stockCount').textContent = favorites.size;
+
+$('#savedBtn').onclick = () => { catState.onlyFav = true; location.hash = '#records'; renderRecords(true); };
+$('#findBtn').onclick = () => {
+  openModal('Поиск по магазину', `<label class="searchBox" style="margin-bottom:14px">${icon('Search')}<input id="mSearch" type="search" placeholder="Начни вводить: Nujabes, Trip-hop, сэмпл..." autofocus></label><div id="mRes"></div>`);
+  const inp = $('#mSearch'), res = $('#mRes');
+  const run = () => {
+    const q = inp.value.trim().toLowerCase();
+    if (!q) { res.innerHTML = '<p style="color:var(--dim);font-size:13px">Ищет по всем 30 понятиям и 28 альбомам.</p>'; return; }
+    const cs = [...concepts.values()].filter(c => (c.title + ' ' + c.definition).toLowerCase().includes(q)).slice(0,6);
+    const albs = [...albums.values()].filter(a => (a.title + ' ' + a.artist).toLowerCase().includes(q)).slice(0,6);
+    res.innerHTML = cs.map(c => `<a class="relLink" href="#guide/${c.id}" onclick="document.getElementById('modal').close()"><span><b>${esc(c.title)}</b><br><small style="color:var(--dim)">Понятие · ${esc(c.group)}</small></span>${icon('ArrowRight')}</a>`).join('')
+      + albs.map(a => `<a class="relLink" href="#record/${a.id}" onclick="document.getElementById('modal').close()"><span><b>${esc(a.title)}</b><br><small style="color:var(--dim)">Пластинка · ${esc(a.artist)}</small></span>${icon('Disc')}</a>`).join('')
+      || '<p style="color:var(--dim)">Ничего не нашлось.</p>';
+  };
+  inp.oninput = run; run();
+};
+$('#shareBtn').onclick = () => {
+  const url = location.href;
+  openModal('Поделиться страницей', `<p style="margin:0 0 12px;font-size:14px;color:var(--dim)">Прямая ссылка на текущий раздел:</p>
+    <input readonly value="${esc(url)}" style="width:100%;padding:10px;background:#f7f6f2;border:1px solid var(--line);border-radius:3px;font:12px var(--mono);margin-bottom:12px">
+    <button id="copyUrlBtn" class="btnPrimary">Скопировать ссылку</button>`);
+  $('#copyUrlBtn').onclick = async () => {
+    try { await navigator.clipboard.writeText(url); toast('Ссылка скопирована'); } catch { toast('Скопируй ссылку из поля выше'); }
+  };
+};
+
+function route() {
+  const h = (location.hash || '#home').replace(/^#/, '');
+  if (/^\d+$/.test(h)) { renderArticle(Number(h)); return; }
+  if (h.startsWith('guide/')) { renderArticle(Number(h.split('/')[1])); return; }
+  if (h === 'guide') { renderGuide(); return; }
+  if (h.startsWith('record/')) { renderAlbum(Number(h.split('/')[1])); return; }
+  if (h === 'records') { renderRecords(); return; }
+  if (h === 'quiz') { renderQuiz(); return; }
+  renderHome();
+}
+window.addEventListener('hashchange', route);
+route();
+</script>
+</body>
+</html>
